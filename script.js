@@ -220,16 +220,16 @@ if (featured) {
   // Stats in the hero
   document.getElementById("stat-internships").textContent = INTERNSHIPS.length;
   document.getElementById("stat-cities").textContent = new Set(INTERNSHIPS.map(x => x.location)).size;
-  document.getElementById("stat-reviews").textContent = REVIEWS.length;
+  document.getElementById("stat-paid").textContent = INTERNSHIPS.filter(isPaid).length;
 
-  // Facts (from the student survey)
+  // Facts (from the student survey) – shown as percentages
+  const percent = count => Math.round(count / REVIEWS.length * 100) + "%";
   const paid = REVIEWS.filter(r => r.pay === "Paid").length;
   const avg = REVIEWS.reduce((sum, r) => sum + r.rating, 0) / REVIEWS.length;
-  const network = REVIEWS.filter(r => r.foundVia.includes("LinkedIn") || r.foundVia.includes("network")).length;
-  document.getElementById("fact-paid").textContent = Math.round(paid / REVIEWS.length * 100) + "%";
+  const offer = REVIEWS.filter(r => r.returnOffer === "Yes").length;
+  document.getElementById("fact-paid").textContent = percent(paid);
   document.getElementById("fact-rating").innerHTML = both(avg.toFixed(1), avg.toFixed(1).replace(".", ","));
-  document.getElementById("fact-network").innerHTML =
-    both(network + " of " + REVIEWS.length, network + " van de " + REVIEWS.length);
+  document.getElementById("fact-offer").textContent = percent(offer);
 
   // Show 6 paid internships first
   const top = INTERNSHIPS

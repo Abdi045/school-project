@@ -508,6 +508,19 @@ select.chip option { background: var(--bg); }
 
 .cta .subtitle { margin-left: auto; margin-right: auto; }
 
+/* A heading with a button on the right (e.g. "Paid HBO internships" + button).
+   flex-wrap puts the button under the heading on small screens. */
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
+  margin-bottom: 10px;
+}
+
+.section-head h2 { margin-bottom: 0; }
+
 .three-cols {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
