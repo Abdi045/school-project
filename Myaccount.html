@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account – InternHub</title>
+  <!-- The DM Sans font from Google Fonts (falls back to Segoe UI without internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lang.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">IH</span>
+      <span>Intern<span class="accent">Hub</span></span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="Internships.html"><span class="en">Internships</span><span class="nl">Stages</span></a>
+      <a href="careertips.html"><span class="en">Career Tips</span><span class="nl">Carrièretips</span></a>
+      <a href="Mychatbot.html"><span class="en">My Chatbot</span><span class="nl">Mijn Chatbot</span></a>
+      <a href="Myaccount.html" class="active"><span class="en">My Account</span><span class="nl">Mijn Account</span></a>
+    </nav>
+    <a href="Myaccount.html" class="avatar" id="nav-avatar">ME</a>
+  </header>
+
+  <div class="lang-bar">
+    <div class="lang-switch">
+      <button data-lang="en">EN</button>
+      <button data-lang="nl">NL</button>
+    </div>
+  </div>
+
+  <main>
+    <h1><span class="en">My <span class="hl">account</span></span><span class="nl">Mijn <span class="hl">account</span></span></h1>
+    <p class="subtitle">
+      <span class="en">Your profile and the internships you saved. (Prototype: everything is stored only in your own browser.)</span>
+      <span class="nl">Je profiel en de stages die je hebt bewaard. (Prototype: alles wordt alleen in je eigen browser opgeslagen.)</span>
+    </p>
+
+    <div class="account-grid">
+
+      <!-- ===== LEFT: PROFILE ===== -->
+      <section class="box profile">
+        <div class="avatar big" id="profile-avatar">ME</div>
+        <h2 id="profile-name"></h2>
+        <p class="meta" id="profile-programme"></p>
+
+        <form class="form" id="profile-form">
+          <label><span class="en">Name</span><span class="nl">Naam</span>
+            <input class="input" type="text" id="name-input"
+                   data-en="e.g. Sam de Vries" data-nl="bijv. Sam de Vries">
+          </label>
+          <label><span class="en">Faculty</span><span class="nl">Faculteit</span>
+            <select class="input" id="faculty-input">
+              <option value="" data-nl="Kies je faculteit">Choose your faculty</option>
+            </select>
+          </label>
+          <label><span class="en">Programme</span><span class="nl">Opleiding</span>
+            <input class="input" type="text" id="programme-input"
+                   data-en="e.g. International Business" data-nl="bijv. International Business">
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" id="paid-input">
+            <span class="en">I'm looking for a paid internship</span><span class="nl">Ik zoek een betaalde stage</span>
+          </label>
+          <button class="btn" type="submit"><span class="en">Save profile</span><span class="nl">Profiel opslaan</span></button>
+          <p class="saved-msg" id="saved-msg"></p>
+        </form>
+      </section>
+
+      <!-- ===== RIGHT: SAVED INTERNSHIPS ===== -->
+      <section>
+        <h2><span class="en">Saved internships</span><span class="nl">Bewaarde stages</span></h2>
+        <p class="subtitle">
+          <span class="en">Click ♡ on any internship to save it here.</span>
+          <span class="nl">Klik op ♡ bij een stage om hem hier te bewaren.</span>
+        </p>
+        <div class="cards" id="saved-list"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <div class="modal-bg" id="modal">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <footer><span class="en">InternHub – concept design, student project</span><span class="nl">InternHub – conceptontwerp, studentenproject</span></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

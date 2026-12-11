@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internships – InternHub</title>
+  <!-- The DM Sans font from Google Fonts (falls back to Segoe UI without internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lang.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">IH</span>
+      <span>Intern<span class="accent">Hub</span></span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="Internships.html" class="active"><span class="en">Internships</span><span class="nl">Stages</span></a>
+      <a href="careertips.html"><span class="en">Career Tips</span><span class="nl">Carrièretips</span></a>
+      <a href="Mychatbot.html"><span class="en">My Chatbot</span><span class="nl">Mijn Chatbot</span></a>
+      <a href="Myaccount.html"><span class="en">My Account</span><span class="nl">Mijn Account</span></a>
+    </nav>
+    <a href="Myaccount.html" class="avatar" id="nav-avatar">ME</a>
+  </header>
+
+  <div class="lang-bar">
+    <div class="lang-switch">
+      <button data-lang="en">EN</button>
+      <button data-lang="nl">NL</button>
+    </div>
+  </div>
+
+  <main>
+    <h1><span class="en">Find <span class="hl">internships</span></span><span class="nl"><span class="hl">Stages</span> zoeken</span></h1>
+    <p class="subtitle">
+      <span class="en">Real internships for HBO students, starting in 2027. Click a card to see what you need to apply, or ♡ to save it.</span>
+      <span class="nl">Echte stages voor hbo-studenten, met start in 2027. Klik op een kaart om te zien wat je nodig hebt om te solliciteren, of op ♡ om hem te bewaren.</span>
+    </p>
+
+    <!-- ===== SEARCH + FILTERS ===== -->
+    <div class="search">
+      <input class="input" type="text" id="search-input"
+             data-en="Search company, field or city..."
+             data-nl="Zoek op bedrijf, vakgebied of stad...">
+    </div>
+
+    <div class="filters">
+      <span class="en">Filters:</span><span class="nl">Filters:</span>
+      <!-- The other options of these two lists are added by script.js -->
+      <select class="chip" id="field-filter">
+        <option value="" data-nl="Alle vakgebieden">All fields</option>
+      </select>
+      <select class="chip" id="city-filter">
+        <option value="" data-nl="Alle steden">All cities</option>
+      </select>
+      <button class="chip" id="paid-filter"><span class="en">Paid only</span><span class="nl">Alleen betaald</span></button>
+      <button class="chip" id="english-filter"><span class="en">English-speaking</span><span class="nl">Engelstalig</span></button>
+      <button class="chip" id="reset-filter"><span class="en">Reset</span><span class="nl">Wissen</span></button>
+    </div>
+
+    <p class="result-count" id="result-count"></p>
+
+    <!-- ===== ALL CARDS (filled by script.js) ===== -->
+    <section class="cards" id="internship-list"></section>
+  </main>
+
+  <div class="modal-bg" id="modal">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <footer><span class="en">InternHub – concept design, student project</span><span class="nl">InternHub – conceptontwerp, studentenproject</span></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

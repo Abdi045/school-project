@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Chatbot – InternHub</title>
+  <!-- The DM Sans font from Google Fonts (falls back to Segoe UI without internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lang.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">IH</span>
+      <span>Intern<span class="accent">Hub</span></span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="Internships.html"><span class="en">Internships</span><span class="nl">Stages</span></a>
+      <a href="careertips.html"><span class="en">Career Tips</span><span class="nl">Carrièretips</span></a>
+      <a href="Mychatbot.html" class="active"><span class="en">My Chatbot</span><span class="nl">Mijn Chatbot</span></a>
+      <a href="Myaccount.html"><span class="en">My Account</span><span class="nl">Mijn Account</span></a>
+    </nav>
+    <a href="Myaccount.html" class="avatar" id="nav-avatar">ME</a>
+  </header>
+
+  <div class="lang-bar">
+    <div class="lang-switch">
+      <button data-lang="en">EN</button>
+      <button data-lang="nl">NL</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="chat">
+      <h1><span class="en">InternHub <span class="hl">Assistant</span></span><span class="nl">InternHub <span class="hl">Assistent</span></span></h1>
+      <p class="subtitle">
+        <span class="en">Answers based on real internships and advice from THUAS students.</span>
+        <span class="nl">Antwoorden op basis van echte stages en advies van THUAS-studenten.</span>
+      </p>
+
+      <div class="messages" id="messages">
+        <div class="msg bot">
+          <span class="en">Hi! I can help you with finding an internship, mistakes to avoid, getting a job offer, paid internships, or internships in a specific field or city. What do you want to know?</span>
+          <span class="nl">Hoi! Ik help je met het vinden van een stage, fouten die je moet vermijden, een baanaanbod krijgen, betaalde stages, of stages in een bepaald vakgebied of een bepaalde stad. Wat wil je weten?</span>
+        </div>
+      </div>
+
+      <!-- Quick question buttons -->
+      <div class="suggestions">
+        <button class="chip suggestion"><span class="en">How do I find an internship?</span><span class="nl">Hoe vind ik een stage?</span></button>
+        <button class="chip suggestion"><span class="en">What mistakes should I avoid?</span><span class="nl">Welke fouten moet ik vermijden?</span></button>
+        <button class="chip suggestion"><span class="en">How do I get a job offer?</span><span class="nl">Hoe krijg ik een baanaanbod?</span></button>
+        <button class="chip suggestion"><span class="en">Are internships paid?</span><span class="nl">Zijn stages betaald?</span></button>
+        <button class="chip suggestion"><span class="en">Internships in The Hague</span><span class="nl">Stages in Den Haag</span></button>
+      </div>
+
+      <form class="chat-input" id="chat-form">
+        <input class="input" id="user-input" type="text" autocomplete="off"
+               data-en="Type your question..." data-nl="Typ je vraag...">
+        <button class="btn" type="submit"><span class="en">Send</span><span class="nl">Verstuur</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer><span class="en">InternHub – concept design, student project</span><span class="nl">InternHub – conceptontwerp, studentenproject</span></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
