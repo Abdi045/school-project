@@ -736,3 +736,48 @@ footer {
   .cards, .three-cols, .tip-grid, .takeaways,
   .account-grid .cards, .facts { grid-template-columns: 1fr; }
 }
+
+/* ---------- 15. AI chatbot ---------- */
+/* The "typing..." bubble: three dots that jump one after another */
+.msg.typing { display: flex; gap: 5px; padding: 16px; }
+.msg.typing span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  animation: typing-dot 1s infinite;
+}
+.msg.typing span:nth-child(2) { animation-delay: 0.15s; }
+.msg.typing span:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes typing-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.5; }
+  30%           { transform: translateY(-5px); opacity: 1; }
+}
+
+/* The small "AI" label at the top of an AI answer */
+.ai-label {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Bullet lists and links inside an AI answer */
+.ai-list { padding-left: 20px; margin: 4px 0; }
+.ai-list li::marker { color: var(--accent); }
+.msg.ai a { color: var(--green); word-break: break-all; }
+
+/* "The AI is busy" note above a keyword answer */
+.ai-note { display: block; margin-bottom: 6px; color: var(--text-muted); font-size: 13px; font-style: italic; }
+
+/* The notice under the chat */
+.ai-notice { margin-top: 14px; color: var(--text-muted); font-size: 13px; line-height: 1.5; }
+
+/* Input and send button while waiting for an answer */
+.chat-input .input:disabled,
+.chat-input .btn:disabled { opacity: 0.55; cursor: not-allowed; }

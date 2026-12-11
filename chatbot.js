@@ -1,9 +1,20 @@
+// Paste your Cloudflare Worker URL here, e.g. "https://internhub-ai.yourname.workers.dev"
+// Empty ("") = no AI, the page only uses the simple keyword bot below.
+const WORKER_URL = "";
+
 // =====================================================================
-//  chatbot.js – a simple keyword chatbot (English + Dutch)
+//  chatbot.js – an AI chatbot with a simple keyword bot as backup
+//
+//  The AI (sections 4-7):
+//  - Your question goes to our Cloudflare Worker (WORKER_URL).
+//  - The Worker asks Google Gemini and sends back a plain-text answer.
+//  - If that fails for any reason, the keyword bot answers instead.
+//
+//  The keyword bot (sections 1-3):
 //  1. First it checks if you mention a company, city or field from data.js
 //  2. Then it looks for keywords in the topics below
 //  3. If nothing matches, it gives the fallback answer
-//  Every answer is made in English AND Dutch with both() from lang.js,
+//  Every keyword answer is made in English AND Dutch with both() from lang.js,
 //  so switching the language also switches the old answers.
 // =====================================================================
 
@@ -130,9 +141,11 @@ function dataAnswer(q) {
 }
 
 
-// ---------- 3. PICK AN ANSWER ----------
 
-function getAnswer(question) {
+// ---------- 3. PICK A KEYWORD ANSWER ----------
+// Returns HTML with both languages (made with both()).
+
+function keywordAnswer(question) {
   const q = question.toLowerCase();
 
   const fromData = dataAnswer(q);
@@ -153,41 +166,223 @@ function getAnswer(question) {
 
 const chatForm = document.getElementById("chat-form");
 const userInput = document.getElementById("user-input");
+const sendButton = chatForm.querySelector("button");
 const messages = document.getElementById("messages");
+
+// Puts a bubble in the chat and scrolls down to it
+function showBubble(bubble) {
+  messages.appendChild(bubble);
+  messages.scrollTop = messages.scrollHeight;
+}
 
 // Your own message: textContent, so typed HTML is shown as plain text
 function addUserMessage(text) {
   const bubble = document.createElement("div");
   bubble.className = "msg user";
   bubble.textContent = text;
-  messages.appendChild(bubble);
-  messages.scrollTop = messages.scrollHeight;
+  showBubble(bubble);
 }
 
-// The bot's message: HTML with both languages
+// A keyword-bot message: our OWN HTML with both languages (safe, we wrote it)
 function addBotMessage(html) {
   const bubble = document.createElement("div");
   bubble.className = "msg bot";
   bubble.innerHTML = html;
-  messages.appendChild(bubble);
-  messages.scrollTop = messages.scrollHeight;
+  showBubble(bubble);
+  return bubble;
 }
 
-function ask(question) {
+// An AI message: the AI text is NEVER put in innerHTML.
+// We build the bubble with textContent, so any HTML in the answer is shown as plain text.
+function addAIMessage(text) {
+  const bubble = document.createElement("div");
+  bubble.className = "msg bot ai";
+
+  // The small "AI" label (the same in English and Dutch, so no en/nl spans)
+  const label = document.createElement("span");
+  label.className = "ai-label";
+  label.textContent = "AI";
+  bubble.appendChild(label);
+
+  bubble.appendChild(textToElements(text));
+  showBubble(bubble);
+}
+
+// Turns plain text into safe page elements:
+// - lines starting with "- " become a bullet list
+// - other lines become normal text with a line break after them
+function textToElements(text) {
+  const box = document.createElement("div");
+  let list = null;   // the bullet list we are adding to (null = none right now)
+
+  text.trim().split("\n").forEach(line => {
+    if (line.trim().startsWith("- ")) {
+      // A bullet line: start a new list if needed, then add a list item
+      if (!list) {
+        list = document.createElement("ul");
+        list.className = "ai-list";
+        box.appendChild(list);
+      }
+      const item = document.createElement("li");
+      addTextWithLinks(item, line.trim().slice(2));
+      list.appendChild(item);
+    } else {
+      // A normal line: stop the list and add the text + a line break
+      list = null;
+      const p = document.createElement("span");
+      addTextWithLinks(p, line);
+      box.appendChild(p);
+      box.appendChild(document.createElement("br"));
+    }
+  });
+  // No empty line at the very end
+  if (box.lastChild && box.lastChild.nodeName === "BR") box.lastChild.remove();
+  return box;
+}
+
+// Adds text to an element, and makes https:// links clickable.
+// Safe: the text goes in with createTextNode, the link is made with createElement.
+function addTextWithLinks(element, text) {
+  // Odd parts are the links. The last character of a link can't be . , ; : ! or ?
+  // so "see https://example.com." doesn't put the full stop in the link.
+  const parts = text.split(/(https:\/\/[^\s<>"')]*[^\s<>"').,;:!?])/);
+  parts.forEach((part, i) => {
+    if (i % 2 === 1) {
+      const link = document.createElement("a");
+      link.href = part;              // always starts with https://, so no "javascript:" links
+      link.textContent = part;
+      link.target = "_blank";
+      link.rel = "noopener";
+      element.appendChild(link);
+    } else {
+      element.appendChild(document.createTextNode(part));
+    }
+  });
+}
+
+// The "typing..." bubble with three moving dots
+function showTyping() {
+  const bubble = document.createElement("div");
+  bubble.className = "msg bot typing";
+  bubble.setAttribute("role", "status");
+  bubble.setAttribute("aria-label", currentLang() === "nl" ? "De assistent typt..." : "The assistant is typing...");
+  for (let i = 0; i < 3; i++) {
+    bubble.appendChild(document.createElement("span"));   // one dot
+  }
+  showBubble(bubble);
+  return bubble;
+}
+
+// Turns the input and the send button off (while waiting) or on again
+function setBusy(busy) {
+  userInput.disabled = busy;
+  sendButton.disabled = busy;
+}
+
+
+// ---------- 5. CONVERSATION HISTORY ----------
+// We remember the last messages (plain text), so the AI understands follow-up questions.
+
+const chatHistory = [];   // e.g. { role: "user", text: "..." } and { role: "bot", text: "..." }
+
+function remember(role, text) {
+  chatHistory.push({ role: role, text: text.slice(0, 1000) });   // max 1000 characters
+  if (chatHistory.length > 6) chatHistory.shift();               // keep only the last 6
+}
+
+// The plain text of a keyword answer in the current language (for the history)
+function plainText(html) {
+  const temp = document.createElement("div");
+  temp.innerHTML = html.replace(/<br>/g, "\n");                // our own HTML, not AI text
+  const part = temp.querySelector("." + currentLang());
+  return (part || temp).textContent;
+}
+
+
+// ---------- 6. ASK THE AI (through the Cloudflare Worker) ----------
+// Returns { answer: "..." } when it worked, or { error: "code" } when it failed.
+
+async function askAI(question) {
+  if (WORKER_URL === "") return { error: "no_url" };
+
+  // Stop waiting after 20 seconds
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+
+  try {
+    const response = await fetch(WORKER_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        question: question.slice(0, 500),   // the Worker accepts max 500 characters
+        lang: currentLang(),
+        history: chatHistory
+      }),
+      signal: controller.signal
+    });
+    const data = await response.json().catch(() => ({}));   // {} if it isn't JSON
+
+    if (!response.ok) return { error: data.error || "http_" + response.status };
+    if (typeof data.answer !== "string" || data.answer.trim() === "") return { error: "empty" };
+    return { answer: data.answer };
+  } catch (err) {
+    return { error: "network" };   // no internet, blocked, or the 20 s timeout
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+
+// ---------- 7. ASK A QUESTION ----------
+
+async function ask(question) {
   if (question.trim() === "") return;
+
   addUserMessage(question);
-  setTimeout(() => addBotMessage(getAnswer(question)), 400);
+  setBusy(true);
+  const typing = showTyping();
+
+  // Without a Worker, wait a moment so it still feels like a chat
+  if (WORKER_URL === "") await new Promise(r => setTimeout(r, 400));
+
+  const result = await askAI(question);
+  typing.remove();   // always remove the dots, whatever happened
+
+  let botText;
+  if (result.answer) {
+    // 1) The AI answered
+    addAIMessage(result.answer);
+    botText = result.answer;
+  } else {
+    // 2) Something failed: use the keyword bot
+    const html = keywordAnswer(question);
+    const note = result.error === "rate_limited"
+      ? '<small class="ai-note">' + both("The AI is busy right now, so here is a simple answer.",
+                                         "De AI is nu even druk, dus hier is een eenvoudig antwoord.") + "</small>"
+      : "";
+    addBotMessage(note + html);
+    botText = plainText(html);
+  }
+
+  // Save this question + answer for the next question
+  remember("user", question);
+  remember("bot", botText);
+
+  setBusy(false);
+  userInput.focus();
 }
 
 chatForm.addEventListener("submit", function (event) {
   event.preventDefault();   // stop the page from reloading
-  ask(userInput.value);
+  const question = userInput.value;
   userInput.value = "";
+  ask(question);
 });
 
-// The quick question buttons: ask the text in the chosen language
+// The quick question buttons: ask the text in the chosen language (same AI path)
 document.querySelectorAll(".suggestion").forEach(button => {
   button.addEventListener("click", () => {
+    if (sendButton.disabled) return;   // still waiting for an answer
     ask(button.querySelector("." + currentLang()).textContent);
   });
 });
