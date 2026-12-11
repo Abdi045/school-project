@@ -514,6 +514,35 @@ select.chip option { background: var(--bg); }
   gap: 22px;
 }
 
+/* "Why InternHub?" – three boxes: problem, what we found, solution */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.why { border-top: 4px solid var(--accent); }
+.why:nth-child(2) { border-top-color: var(--orange); }
+.why:nth-child(3) { border-top-color: var(--green); }
+
+.why-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;    /* shows the label in capitals */
+  color: var(--text-muted);
+}
+
+.why p { line-height: 1.6; }
+.why strong { color: var(--text); }
+
+/* on tablets and phones the three boxes go under each other */
+@media (max-width: 900px) {
+  .why-grid { grid-template-columns: 1fr; }
+}
+
 .big-number {
   font-size: 50px;
   font-weight: 700;

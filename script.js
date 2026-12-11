@@ -218,6 +218,11 @@ if (featured) {
   document.getElementById("fact-network").innerHTML =
     both(network + " of " + REVIEWS.length, network + " van de " + REVIEWS.length);
 
+  // "Why InternHub?": how many students found their internship through a job site
+  const jobSite = REVIEWS.filter(r => r.foundVia.includes("Job site")).length;
+  document.getElementById("why-jobsite").textContent = jobSite + " of " + REVIEWS.length;
+  document.getElementById("why-jobsite-nl").textContent = jobSite + " van de " + REVIEWS.length;
+
   // Show 6 paid internships first
   const top = INTERNSHIPS
     .map((x, i) => i)
