@@ -1,6 +1,6 @@
 // Paste your Cloudflare Worker URL here, e.g. "https://internhub-ai.yourname.workers.dev"
 // Empty ("") = no AI, the page only uses the simple keyword bot below.
-const WORKER_URL = "";
+const WORKER_URL = "https://youngman-scene-027d.abdirahmana757.workers.dev";
 
 // =====================================================================
 //  chatbot.js – an AI chatbot with a simple keyword bot as backup
