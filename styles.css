@@ -685,10 +685,16 @@ footer {
   .cards, .three-cols, .tip-grid { grid-template-columns: repeat(2, 1fr); }
   .takeaways { grid-template-columns: repeat(2, 1fr); }
   .account-grid { grid-template-columns: 1fr; }
+  /* min-width: 0 lets grid columns shrink, so a long dropdown can't push the page wider */
+  .account-grid > * { min-width: 0; }
+  .form .input, .form select { width: 100%; }
 }
 
 @media (max-width: 700px) {
   main { padding: 20px 16px 60px; }
+  /* phone menu: the links wrap onto two centered rows instead of being cut off */
+  nav { flex-wrap: wrap; justify-content: center; overflow: visible; }
+  nav a { padding: 7px 12px; font-size: 14px; white-space: nowrap; }
   .lang-bar { padding: 12px 16px 0; }
   h1 { font-size: 34px; }
   h2 { font-size: 26px; }
