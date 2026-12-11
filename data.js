@@ -1936,6 +1936,1559 @@ const INTERNSHIPS = [
       howToApply: "Solliciteer via het formulier op de Sales Academy-pagina van Billink waarnaar de vacature linkt."
     },
     url: "https://stageplaza.nl/stage/151420/afstudeerstage-join-de-billink-sales-academy-mbo4-hbo/"
+  },
+  {
+    company: "RSM Netherlands",
+    title: "Graduation Internship Accounting & Reporting",
+    field: "Finance & Accounting",
+    location: "Hoofddorp",
+    level: "HBO or WO, final phase of study",
+    payType: "Not stated",
+    payAmount: "",
+    language: "Dutch",
+    start: "",
+    duration: "",
+    deadline: "",
+    description: "Combine your graduation research with hands-on work in RSM's accounting and reporting practice at the Hoofddorp office. You help compile financial statements for clients while working on your thesis.",
+    requirements: [
+      "In the final phase of a relevant HBO or WO programme, e.g. Accountancy or Finance & Control",
+      "Accurate and analytical way of working",
+      "Strong focus on quality"
+    ],
+    howToApply: "Apply online via the 'Solliciteren' button, which leads to RSM's application portal.",
+    nl: {
+      title: "Afstudeerstage Accounting & Reporting",
+      level: "HBO of WO, laatste fase van de opleiding",
+      start: "",
+      duration: "",
+      deadline: "",
+      description: "Combineer je afstudeeronderzoek met praktijkervaring binnen de accounting- en reportingpraktijk van RSM in Hoofddorp. Je helpt mee aan jaarrekeningen voor klanten terwijl je aan je scriptie werkt.",
+      requirements: [
+        "In de laatste fase van een relevante hbo- of wo-opleiding, zoals Accountancy of Finance & Control",
+        "Nauwkeurige en analytische werkhouding",
+        "Oog voor kwaliteit"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren', die naar het sollicitatieportaal van RSM leidt."
+    },
+    url: "https://www.consultancy.nl/stages/152228/rsm/afstudeerstage-accounting-reporting"
+  },
+  {
+    company: "Forvis Mazars",
+    title: "Internship Accountancy & Advice",
+    field: "Finance & Accounting",
+    location: "Amsterdam",
+    level: "HBO (Accountancy, Business Administration or Finance & Control)",
+    payType: "Allowance",
+    payAmount: "€800 / month",
+    language: "Dutch",
+    start: "",
+    duration: "Based on 40 hours a week",
+    deadline: "",
+    description: "Join the Accountancy & Advice team in Amsterdam and support SME clients with their annual accounts, administration and financial advice. A practical placement for HBO students who enjoy working with figures.",
+    requirements: [
+      "Enrolled in an HBO programme in Accountancy, Business Administration or Finance & Control",
+      "Strong with numbers",
+      "Professionally critical, honest and ambitious",
+      "Communicative, proactive team player"
+    ],
+    howToApply: "Apply online via the 'Solliciteren' button on the Forvis Mazars careers site.",
+    nl: {
+      title: "Stage Accountancy & Advice",
+      level: "HBO (Accountancy, Bedrijfskunde of Finance & Control)",
+      start: "",
+      duration: "Op basis van 40 uur per week",
+      deadline: "",
+      description: "Werk mee in het Accountancy & Advice-team in Amsterdam en ondersteun mkb-klanten bij hun jaarrekening, administratie en financieel advies. Een praktijkgerichte stage voor hbo-studenten die graag met cijfers werken.",
+      requirements: [
+        "Bezig met een hbo-opleiding Accountancy, Bedrijfskunde of Finance & Control",
+        "Sterk met cijfers",
+        "Professioneel kritisch, integer en ambitieus",
+        "Communicatief, proactief en een teamspeler"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren' op de carrièresite van Forvis Mazars."
+    },
+    url: "https://www.consultancy.nl/stages/152127/forvis-mazars/stage-accountancy-advice"
+  },
+  {
+    company: "PwC",
+    title: "Accountancy Graduation Internship",
+    field: "Finance & Accounting",
+    location: "Amsterdam",
+    level: "HBO or WO, final phase (economics/finance)",
+    payType: "Allowance",
+    payAmount: "",
+    language: "Dutch & English",
+    start: "February 2027 or September 2027",
+    duration: "",
+    deadline: "",
+    description: "Write your thesis while working in PwC's accountancy practice, gaining insight into audits and financial reporting at a Big Four firm. You get a laptop, an internship allowance and travel support.",
+    requirements: [
+      "In the final phase of an HBO or WO programme in economics or finance",
+      "Interest in accountancy and working with figures",
+      "Fluent Dutch and professional-level English",
+      "Available from September or February"
+    ],
+    howToApply: "Submit your CV via the 'Solliciteren' link to PwC's job site.",
+    nl: {
+      title: "Accountancy afstudeerstage",
+      level: "HBO of WO, laatste fase (economisch/financieel)",
+      start: "februari 2027 of september 2027",
+      duration: "",
+      deadline: "",
+      description: "Schrijf je scriptie terwijl je meedraait in de accountancypraktijk van PwC en krijg inzicht in controles en financiële verslaggeving bij een Big Four-kantoor. Je krijgt een laptop, een stagevergoeding en een reiskostenvergoeding.",
+      requirements: [
+        "In de laatste fase van een economische of financiële hbo- of wo-opleiding",
+        "Interesse in accountancy en werken met cijfers",
+        "Vloeiend Nederlands en Engels op professioneel niveau",
+        "Beschikbaar vanaf september of februari"
+      ],
+      howToApply: "Upload je cv via de link 'Solliciteren' naar de vacaturesite van PwC."
+    },
+    url: "https://www.consultancy.nl/stages/152035/pwc/accountancy-afstudeerstage-alle-kantoren"
+  },
+  {
+    company: "ABN AMRO MeesPierson",
+    title: "Internship Assistant Account Manager (Private Banking)",
+    field: "Finance & Accounting",
+    location: "Haarlem",
+    level: "HBO or WO student",
+    payType: "Allowance",
+    payAmount: "€750 / month",
+    language: "Dutch",
+    start: "February 2027",
+    duration: "At least 20 weeks, at least 4 days a week",
+    deadline: "",
+    description: "Support private bankers in Haarlem by preparing client meetings, running risk analyses and handling client questions and transactions. You get a close look at wealth management for wealthy clients and entrepreneurs.",
+    requirements: [
+      "HBO or WO student",
+      "Analytical, proactive and precise",
+      "Client-focused team player",
+      "Excellent Dutch",
+      "Available from February 2027 for at least 20 weeks, at least 4 days a week in the office"
+    ],
+    howToApply: "Apply online via the application button that links to werkenbijabnamro.nl.",
+    nl: {
+      title: "Stage Assistent(e) Accountmanager (MeesPierson)",
+      level: "HBO- of WO-student",
+      start: "februari 2027",
+      duration: "Minimaal 20 weken, minimaal 4 dagen per week",
+      deadline: "",
+      description: "Ondersteun private bankers in Haarlem bij het voorbereiden van klantgesprekken, het maken van risicoanalyses en het afhandelen van klantvragen en transacties. Je krijgt een kijkje in vermogensbeheer voor vermogende particulieren en ondernemers.",
+      requirements: [
+        "HBO- of WO-student",
+        "Analytisch, proactief en nauwkeurig",
+        "Klantgericht en een teamspeler",
+        "Uitstekende beheersing van het Nederlands",
+        "Beschikbaar vanaf februari 2027 voor minimaal 20 weken, minimaal 4 dagen per week op kantoor"
+      ],
+      howToApply: "Solliciteer online via de sollicitatieknop die naar werkenbijabnamro.nl leidt."
+    },
+    url: "https://www.banken.nl/stages/11906/abn-amro/stage-assistente-accountmanager-abn-amro-meespierson"
+  },
+  {
+    company: "Deloitte",
+    title: "Work Placement SME Accountancy & Advisory",
+    field: "Finance & Accounting",
+    location: "Alkmaar",
+    level: "HBO (Accountancy or Business Economics)",
+    payType: "Allowance",
+    payAmount: "€1,000 / month",
+    language: "Dutch",
+    start: "",
+    duration: "24, 32 or 40 hours a week",
+    deadline: "",
+    description: "Work alongside Deloitte's SME team in Alkmaar on bookkeeping, annual accounts and VAT, income and corporate tax returns. You also analyse and report on clients' financial data.",
+    requirements: [
+      "Studying HBO Accountancy or Business Economics",
+      "Passion for numbers and motivation for SME accountancy",
+      "Eager to learn",
+      "Fluent Dutch",
+      "Available 24, 32 or 40 hours a week"
+    ],
+    howToApply: "Apply via the company website using the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Meewerkstage MKB Accountancy & Advies",
+      level: "HBO (Accountancy of Bedrijfseconomie)",
+      start: "",
+      duration: "24, 32 of 40 uur per week",
+      deadline: "",
+      description: "Werk mee met het mkb-team van Deloitte in Alkmaar aan boekhoudingen, jaarrekeningen en aangiften voor btw, inkomstenbelasting en vennootschapsbelasting. Daarnaast analyseer en rapporteer je financiële gegevens van klanten.",
+      requirements: [
+        "Bezig met de hbo-opleiding Accountancy of Bedrijfseconomie",
+        "Passie voor cijfers en motivatie voor mkb-accountancy",
+        "Leergierig",
+        "Vloeiend Nederlands",
+        "Beschikbaar voor 24, 32 of 40 uur per week"
+      ],
+      howToApply: "Solliciteer via de website van het bedrijf met de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1128380/meewerkstage-mkb-accountancy---advies"
+  },
+  {
+    company: "Atradius",
+    title: "Internship Financial Analyst - Risk Services",
+    field: "Finance & Accounting",
+    location: "Amsterdam",
+    level: "HBO or WO (Finance, Business Economics, Accountancy or similar)",
+    payType: "Allowance",
+    payAmount: "€650",
+    language: "Dutch",
+    start: "",
+    duration: "Full-time",
+    deadline: "22 January 2027",
+    description: "Help the credit insurer's underwriting team assess companies, set credit limits and carry out revisions using financial analyses. Optionally you write an extra report, for example on a trade sector.",
+    requirements: [
+      "Studying HBO or WO Finance, Business Economics, Commercial Economics, Finance & Control or Accountancy",
+      "Good numerical insight",
+      "Independent, accurate and eager to learn",
+      "Dutch speaker"
+    ],
+    howToApply: "Apply via the company website using the 'Solliciteren op website' button before 22 January 2027.",
+    nl: {
+      title: "Stage Financial Analyst - Risk Services",
+      level: "HBO of WO (Finance, Bedrijfseconomie, Accountancy of vergelijkbaar)",
+      start: "",
+      duration: "Fulltime",
+      deadline: "22 januari 2027",
+      description: "Ondersteun het underwritingteam van deze kredietverzekeraar bij het beoordelen van bedrijven, het toekennen van kredietlimieten en het uitvoeren van revisies met financiële analyses. Eventueel schrijf je een extra rapport, bijvoorbeeld over een branche.",
+      requirements: [
+        "Studie HBO of WO Finance, Bedrijfseconomie, Commerciële Economie, Finance & Control of Accountancy",
+        "Goed cijfermatig inzicht",
+        "Zelfstandig, nauwkeurig en leergierig",
+        "Nederlandstalig"
+      ],
+      howToApply: "Solliciteer vóór 22 januari 2027 via de website van het bedrijf met de knop 'Solliciteren op website'."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1119741/stage-financial-analyst---risk-services"
+  },
+  {
+    company: "Yezzer",
+    title: "Intern Financial Advisor (HBO FTA)",
+    field: "Finance & Accounting",
+    location: "Amsterdam",
+    level: "HBO (Finance, Tax & Advice, Banking & Insurance or Commercial Economics)",
+    payType: "Allowance",
+    payAmount: "€600 / month",
+    language: "Dutch",
+    start: "",
+    duration: "Full-time (40 hours a week), partly remote possible",
+    deadline: "",
+    description: "At this small Amsterdam insurance adviser you help business owners map and manage their risks, serve new and existing clients and liaise with insurers. You also contribute ideas for improving products and service.",
+    requirements: [
+      "Studying HBO Finance, Tax & Advice, Banking & Insurance or Commercial Economics",
+      "Wft Basis diploma (obtained or in progress) is a plus",
+      "Fluent Dutch"
+    ],
+    howToApply: "Apply via the company website using the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stagiair Financieel Adviseur (HBO FTA)",
+      level: "HBO (Finance, Tax & Advice, Bank & Verzekeren of Commerciële Economie)",
+      start: "",
+      duration: "Fulltime (40 uur per week), deels thuiswerken mogelijk",
+      deadline: "",
+      description: "Bij deze kleine Amsterdamse verzekeringsadviseur help je ondernemers hun risico's in kaart te brengen en te beheersen, bedien je nieuwe en bestaande klanten en heb je contact met verzekeraars. Ook denk je mee over verbeteringen in producten en service.",
+      requirements: [
+        "Bezig met de hbo-opleiding Finance, Tax & Advice, Bank & Verzekeren of Commerciële Economie",
+        "Wft Basis-diploma (behaald of mee bezig) is een pré",
+        "Vloeiend Nederlands"
+      ],
+      howToApply: "Solliciteer via de website van het bedrijf met de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1125367/stagiair-financieel-adviseur--hbo-fta-"
+  },
+  {
+    company: "Svalner Atlas Advisors",
+    title: "Work Placement / Graduation Internship Tax Reporting",
+    field: "Finance & Accounting",
+    location: "Amsterdam",
+    level: "HBO tax programme (Fiscaal Recht / Finance, Tax & Advice)",
+    payType: "Allowance",
+    payAmount: "€1,000 / month",
+    language: "Dutch & English",
+    start: "",
+    duration: "32 hours a week (incl. thesis time); start and length by agreement",
+    deadline: "",
+    description: "Rotate through tax teams covering corporate tax, income tax and VAT, helping prepare returns and objections and researching tax questions. Graduation interns spend about two days a week on their thesis.",
+    requirements: [
+      "Enrolled in a tax-focused HBO programme",
+      "Relevant subject knowledge",
+      "Good spoken and written Dutch and English",
+      "Eager to learn, accurate and proactive",
+      "Able to work independently and in a team"
+    ],
+    howToApply: "Apply via the 'Apply for this job' button on the listing.",
+    nl: {
+      title: "Meewerk-/afstudeerstage Tax Reporting",
+      level: "Fiscale hbo-opleiding",
+      start: "",
+      duration: "32 uur per week (inclusief scriptietijd); start en duur in overleg",
+      deadline: "",
+      description: "Je rouleert langs fiscale teams voor vennootschapsbelasting, inkomstenbelasting en btw en helpt bij aangiften, bezwaarschriften en fiscaal onderzoek. Afstudeerders besteden ongeveer twee dagen per week aan hun scriptie.",
+      requirements: [
+        "Ingeschreven bij een fiscale hbo-opleiding",
+        "Relevante vakkennis",
+        "Goede beheersing van Nederlands en Engels in woord en geschrift",
+        "Leergierig, nauwkeurig en proactief",
+        "Kan zelfstandig en in teamverband werken"
+      ],
+      howToApply: "Solliciteer via de knop 'Apply for this job' bij de vacature."
+    },
+    url: "https://svalneratlasgroup.teamtailor.com/jobs/7027333-meewerk-afstudeerstage-tax-reporting"
+  },
+  {
+    company: "KPMG",
+    title: "Graduation Internship Audit (Rotterdam / The Hague)",
+    field: "Finance & Accounting",
+    location: "The Hague",
+    level: "HBO or WO, Accountancy / Business Economics / Business Administration",
+    payType: "Allowance",
+    payAmount: "€1,000 / month",
+    language: "Dutch & English",
+    start: "1 February 2027",
+    duration: "Full-time, hybrid (offices in Rotterdam and The Hague)",
+    deadline: "",
+    description: "Write your thesis in KPMG's audit practice while joining real client audit engagements. You work hybrid from the Rotterdam and The Hague offices.",
+    requirements: [
+      "Enrolled in an HBO or WO programme in Accountancy, Business Economics or Business Administration",
+      "Ambition to become a chartered accountant (RA)",
+      "Fluent Dutch and English, written and spoken",
+      "Analytical, accurate, proactive and a team player",
+      "Extracurricular activities (board role, volunteering) are a plus"
+    ],
+    howToApply: "Apply online via the KPMG website using the link on the listing.",
+    nl: {
+      title: "Afstudeerstage Audit (Rotterdam / Den Haag)",
+      level: "Hbo of wo, Accountancy / Bedrijfseconomie / Bedrijfskunde",
+      start: "1 februari 2027",
+      duration: "Fulltime, hybride (kantoren Rotterdam en Den Haag)",
+      deadline: "",
+      description: "Je schrijft je scriptie binnen de auditpraktijk van KPMG en draait mee in echte controleopdrachten bij klanten. Je werkt hybride vanuit de kantoren in Rotterdam en Den Haag.",
+      requirements: [
+        "Je volgt een hbo- of wo-opleiding Accountancy, Bedrijfseconomie of Bedrijfskunde",
+        "Ambitie om registeraccountant (RA) te worden",
+        "Vloeiend Nederlands en Engels, in woord en geschrift",
+        "Analytisch, nauwkeurig, proactief en een teamspeler",
+        "Nevenactiviteiten (bestuursjaar, vrijwilligerswerk) zijn een pré"
+      ],
+      howToApply: "Solliciteer online via de website van KPMG met de link in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1086647/afstudeerstage-audit---rotterdam-den-haag"
+  },
+  {
+    company: "Baker Tilly",
+    title: "Graduation Internship SME Accountancy",
+    field: "Finance & Accounting",
+    location: "The Hague",
+    level: "HBO or WO Accountancy",
+    payType: "Allowance",
+    payAmount: "€725–€850 / month",
+    language: "Dutch",
+    start: "1 February 2027",
+    duration: "32–40 hours a week",
+    deadline: "",
+    description: "Graduate at Baker Tilly's The Hague office while supporting the SME accountancy team, including visits to clients. A practical way to finish your accountancy degree inside a mid-size advisory firm.",
+    requirements: [
+      "Enrolled in an HBO or WO Accountancy programme",
+      "Strong spoken and written communication skills, including English",
+      "Fluent Dutch",
+      "Available 32–40 hours a week"
+    ],
+    howToApply: "Apply online via the Baker Tilly website using the link on the listing.",
+    nl: {
+      title: "Afstudeerstage MKB Accountancy",
+      level: "Hbo of wo Accountancy",
+      start: "1 februari 2027",
+      duration: "32–40 uur per week",
+      deadline: "",
+      description: "Je studeert af op het Haagse kantoor van Baker Tilly en ondersteunt het MKB-accountancyteam, inclusief klantbezoeken. Een praktische manier om je accountancyopleiding af te ronden bij een middelgroot adviesbureau.",
+      requirements: [
+        "Je volgt een hbo- of wo-opleiding Accountancy",
+        "Sterke mondelinge en schriftelijke communicatie, ook in het Engels",
+        "Vloeiend Nederlands",
+        "Beschikbaar voor 32–40 uur per week"
+      ],
+      howToApply: "Solliciteer online via de website van Baker Tilly met de link in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1095230/afstudeerstage-mkb-accountancy"
+  },
+  {
+    company: "BDO Nederland",
+    title: "Graduation Internship SME Accountancy (HBO)",
+    field: "Finance & Accounting",
+    location: "Rotterdam",
+    level: "HBO student",
+    payType: "Allowance",
+    payAmount: "€900 / month",
+    language: "Dutch",
+    start: "1 February 2027",
+    duration: "32–40 hours a week",
+    deadline: "",
+    description: "Complete your HBO graduation project at BDO's Rotterdam office next to Rotterdam Centraal, working in the compilation (samenstel) practice for SME clients.",
+    requirements: [
+      "Currently enrolled in an HBO programme",
+      "Eager to learn",
+      "Accurate and able to multitask",
+      "Fluent Dutch",
+      "Available 32–40 hours a week"
+    ],
+    howToApply: "Apply online via the BDO website using the link on the listing.",
+    nl: {
+      title: "Afstudeerstage Accountancy MKB (hbo)",
+      level: "Hbo-student",
+      start: "1 februari 2027",
+      duration: "32–40 uur per week",
+      deadline: "",
+      description: "Je rondt je hbo-afstudeeropdracht af op het Rotterdamse kantoor van BDO naast Rotterdam Centraal en werkt mee in de samenstelpraktijk voor mkb-klanten.",
+      requirements: [
+        "Je volgt momenteel een hbo-opleiding",
+        "Leergierig",
+        "Nauwkeurig en goed in multitasken",
+        "Vloeiend Nederlands",
+        "Beschikbaar voor 32–40 uur per week"
+      ],
+      howToApply: "Solliciteer online via de website van BDO met de link in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1100395/afstudeerstage-accountancy-mkb---hbo"
+  },
+  {
+    company: "Van Oers",
+    title: "Audit Intern",
+    field: "Finance & Accounting",
+    location: "Rotterdam",
+    level: "HBO Accountancy",
+    payType: "Allowance",
+    payAmount: "€1,000 / month",
+    language: "Dutch",
+    start: "",
+    duration: "Full-time",
+    deadline: "",
+    description: "Join the audit team of this mid-size accountancy and tax firm in Rotterdam, visiting clients and helping with year-end audits. Includes personal mentoring, training, a laptop and travel allowance.",
+    requirements: [
+      "Enrolled in HBO Accountancy",
+      "Strong drive to learn and apply knowledge",
+      "Accurate, critical, communicative and able to work independently",
+      "Analytical and not afraid to ask for help",
+      "Fluent Dutch"
+    ],
+    howToApply: "Apply online via the Van Oers website using the link on the listing.",
+    nl: {
+      title: "Stagiair(e) Audit",
+      level: "Hbo Accountancy",
+      start: "",
+      duration: "Fulltime",
+      deadline: "",
+      description: "Je versterkt het auditteam van dit middelgrote accountants- en belastingadvieskantoor in Rotterdam, gaat mee naar klanten en helpt bij jaarrekeningcontroles. Inclusief persoonlijke begeleiding, opleiding, laptop en reiskostenvergoeding.",
+      requirements: [
+        "Je volgt de opleiding hbo Accountancy",
+        "Sterke drive om te leren en kennis toe te passen",
+        "Nauwkeurig, kritisch, communicatief en zelfstandig",
+        "Analytisch en niet bang om hulp te vragen",
+        "Vloeiend Nederlands"
+      ],
+      howToApply: "Solliciteer online via de website van Van Oers met de link in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1038729/stagiair-e--audit"
+  },
+  {
+    company: "Woonstad Rotterdam",
+    title: "Graduation Internship Real Estate Steering / Finance",
+    field: "Finance & Accounting",
+    location: "Rotterdam",
+    level: "HBO (preferably Business Administration, Finance & Control or Real Estate)",
+    payType: "Allowance",
+    payAmount: "€749 / month",
+    language: "Dutch",
+    start: "",
+    duration: "4–6 months, 32–36 hours a week",
+    deadline: "",
+    description: "Graduate at one of Rotterdam's largest housing associations, researching how financial data and analysis can steer its real-estate portfolio.",
+    requirements: [
+      "Preferably an HBO programme in Business Administration, Finance & Control or Real Estate",
+      "Interest in real-estate management and data analysis",
+      "Analytical, solution-oriented and detail-minded",
+      "Clear communicator and collaborative",
+      "Fluent Dutch",
+      "Available 4–6 months, 32–36 hours a week"
+    ],
+    howToApply: "Apply online via the Woonstad Rotterdam website using the link on the listing.",
+    nl: {
+      title: "Afstudeerstage Vastgoedsturing / Finance",
+      level: "Hbo (bij voorkeur Bedrijfskunde, Finance & Control of Vastgoedkunde)",
+      start: "",
+      duration: "4–6 maanden, 32–36 uur per week",
+      deadline: "",
+      description: "Je studeert af bij een van de grootste woningcorporaties van Rotterdam en onderzoekt hoe financiële data en analyses de vastgoedportefeuille kunnen sturen.",
+      requirements: [
+        "Bij voorkeur een hbo-opleiding Bedrijfskunde, Finance & Control of Vastgoedkunde",
+        "Interesse in vastgoedsturing en data-analyse",
+        "Analytisch, oplossingsgericht en oog voor detail",
+        "Communiceert helder en werkt graag samen",
+        "Vloeiend Nederlands",
+        "Beschikbaar voor 4–6 maanden, 32–36 uur per week"
+      ],
+      howToApply: "Solliciteer online via de website van Woonstad Rotterdam met de link in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1120631/afstudeerstage-vastgoedsturing--finance"
+  },
+  {
+    company: "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (ACOI)",
+    title: "Legal Internship at the Advisory Board on Openness and Information Management (ACOI)",
+    field: "Law & Government",
+    location: "The Hague",
+    level: "HBO law student (MBO 4 and WO also accepted)",
+    payType: "Allowance",
+    payAmount: "€800 / month",
+    language: "Dutch",
+    start: "February 2027",
+    duration: "1 February – 2 August 2027, 16–36 hours a week (in consultation)",
+    deadline: "18 December 2026",
+    description: "You enter summaries of court rulings into the case-law database of the Woo-Wijzer platform and learn how the Dutch Open Government Act (Woo) is developing. You can also join team meetings and practise writing case annotations.",
+    requirements: [
+      "Enrolled in an MBO or HBO law programme, or a WO law degree at a Dutch university",
+      "Hours per week agreed in consultation (16–36)",
+      "Interest in the Open Government Act (Woo) is a plus"
+    ],
+    howToApply: "Apply online via the 'Solliciteren' button on the listing, which opens the ministry's application form.",
+    nl: {
+      title: "Juridische werkstage bij het Adviescollege Openbaarheid en Informatiehuishouding (ACOI)",
+      level: "Hbo-student rechten (ook mbo 4 en wo)",
+      start: "februari 2027",
+      duration: "1 februari – 2 augustus 2027, 16–36 uur per week (in overleg)",
+      deadline: "18 december 2026",
+      description: "Je verwerkt samenvattingen van rechterlijke uitspraken in de jurisprudentiedatabase van het platform Woo-Wijzer en leert zo hoe de Wet open overheid zich ontwikkelt. Daarnaast schuif je aan bij teamoverleggen en oefen je met het schrijven van annotaties.",
+      requirements: [
+        "Je volgt een mbo- of hbo-opleiding rechten, of een wo-opleiding rechten aan een Nederlandse universiteit",
+        "Aantal uren per week in overleg (16–36)",
+        "Interesse in de Wet open overheid (Woo) is mooi meegenomen"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren' op de vacature; die leidt naar het sollicitatieformulier van het ministerie."
+    },
+    url: "https://www.werkenbijdeoverheid.nl/stages/juridische-werkstage-bij-het-acoi-BZK2692-2010-3338"
+  },
+  {
+    company: "Ministerie van Justitie en Veiligheid",
+    title: "Intern – Dutch Presidency of the Council of Europe",
+    field: "Law & Government",
+    location: "The Hague",
+    level: "HBO or WO bachelor, final phase",
+    payType: "Allowance",
+    payAmount: "€800 / month",
+    language: "Dutch & English",
+    start: "March 2027",
+    duration: "1 March – 1 September 2027, 40 hours a week",
+    deadline: "28 December 2026",
+    description: "You support the ministry's project team preparing the Netherlands' 2027 presidency of the Council of Europe, helping organise events on human rights, rule of law and democracy and preparing working visits, meetings and advice for senior officials. You work closely with other ministries and the Dutch permanent representation in Strasbourg.",
+    requirements: [
+      "Finishing an HBO or WO bachelor, e.g. (international) law, international relations, project or event management",
+      "Good spoken and written Dutch and English",
+      "Strong networking, organising and planning skills",
+      "Knowledge of the Council of Europe or event-planning experience is a plus",
+      "Certificate of conduct (VOG) and a signed confidentiality statement required"
+    ],
+    howToApply: "Apply online via the 'Solliciteren' button on the listing; interviews take place in early January 2027.",
+    nl: {
+      title: "Stagiair Raad van Europa (RvE) voorzitterschap",
+      level: "Afrondende fase hbo- of wo-bachelor",
+      start: "maart 2027",
+      duration: "1 maart – 1 september 2027, 40 uur per week",
+      deadline: "28 december 2026",
+      description: "Je ondersteunt het projectteam dat het Nederlandse voorzitterschap van de Raad van Europa in 2027 voorbereidt, onder meer door evenementen over mensenrechten, rechtsstaat en democratie te helpen organiseren en werkbezoeken, overleggen en adviezen voor te bereiden. Je werkt nauw samen met andere ministeries en de Permanente Vertegenwoordiging in Straatsburg.",
+      requirements: [
+        "Je rondt een hbo- of wo-bachelor af, bijvoorbeeld (internationaal) recht, internationale betrekkingen, project- of eventmanagement",
+        "Goede beheersing van Nederlands en Engels in woord en geschrift",
+        "Sterk in netwerken, organiseren en plannen",
+        "Kennis van de Raad van Europa of ervaring met evenementen is een pre",
+        "Een VOG en een ondertekende geheimhoudingsverklaring zijn vereist"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren' op de vacature; de gesprekken zijn begin januari 2027."
+    },
+    url: "https://www.werkenbijdeoverheid.nl/stages/stagiair-raad-van-europa-rve-voorzitterschap-JUS-2026-7144"
+  },
+  {
+    company: "Ministerie van Sociale Zaken en Werkgelegenheid",
+    title: "Campus Recruiter Internship (meewerkstage)",
+    field: "HR & Management",
+    location: "The Hague",
+    level: "HBO student (HRM, Psychology or similar)",
+    payType: "Allowance",
+    payAmount: "€800 / month",
+    language: "",
+    start: "",
+    duration: "At least 4 months, 32–36 hours a week (partly hybrid)",
+    deadline: "22 December 2026",
+    description: "You join the ministry's recruitment team, helping recruit interns and starters, maintaining contact with schools and supporting career events. You also work on improving the internship office, for example onboarding of interns and finding more internship supervisors.",
+    requirements: [
+      "HBO student in HRM, Psychology or a comparable programme",
+      "Proactive, communicative and curious",
+      "Available for at least 4 months, 32–36 hours a week"
+    ],
+    howToApply: "Apply online with your CV and motivation letter via the 'Solliciteren' button; interviews are on 7 January 2027.",
+    nl: {
+      title: "Meewerkstage Campus Recruiter",
+      level: "Hbo-student (HRM, Psychologie of vergelijkbaar)",
+      start: "",
+      duration: "Minimaal 4 maanden, 32–36 uur per week (deels hybride)",
+      deadline: "22 december 2026",
+      description: "Je draait mee in het recruitmentteam van het ministerie: je helpt bij de werving van stagiairs en starters, onderhoudt contact met onderwijsinstellingen en ondersteunt bij carrière-events. Ook werk je aan het verbeteren van het stagebureau, bijvoorbeeld de onboarding van stagiairs en het werven van meer stagebegeleiders.",
+      requirements: [
+        "Hbo-student HRM, Psychologie of een vergelijkbare opleiding",
+        "Proactief, communicatief sterk en nieuwsgierig",
+        "Minimaal 4 maanden beschikbaar voor 32–36 uur per week"
+      ],
+      howToApply: "Solliciteer online met cv en motivatiebrief via de knop 'Solliciteren'; de gesprekken zijn op 7 januari 2027."
+    },
+    url: "https://www.werkenbijdeoverheid.nl/stages/meewerkstage-campus-recruiter-SZW-2026-1910"
+  },
+  {
+    company: "Rijksdienst voor Ondernemend Nederland (RVO) – CBI",
+    title: "Internship in International Projects at CBI",
+    field: "Law & Government",
+    location: "The Hague",
+    level: "HBO or WO student",
+    payType: "Allowance",
+    payAmount: "€800 / month",
+    language: "Dutch & English",
+    start: "February 2027",
+    duration: "1 February – 1 August 2027, 36–40 hours a week (hybrid, about 2 office days a week)",
+    deadline: "18 December 2026",
+    description: "At CBI, the government agency that helps businesses in developing countries export to Europe, you support programme managers on international projects, events, trade fairs and export-coaching activities. You gain experience in development cooperation, sustainability and international trade policy.",
+    requirements: [
+      "Enrolled at a Dutch HBO or WO institution for the whole internship, e.g. international studies, economics, history, communication or political science",
+      "Affinity with international trade and/or development cooperation",
+      "Good spoken and written English and working Dutch (at least B2 speaking and reading)",
+      "Able to plan, prioritise and adapt to changing tasks"
+    ],
+    howToApply: "Apply online via the 'Solliciteren' button on the listing.",
+    nl: {
+      title: "Stage Internationale Projecten bij het CBI",
+      level: "Hbo- of wo-student",
+      start: "februari 2027",
+      duration: "1 februari – 1 augustus 2027, 36–40 uur per week (hybride, gemiddeld 2 dagen op kantoor)",
+      deadline: "18 december 2026",
+      description: "Bij het CBI, de overheidsdienst die bedrijven in ontwikkelingslanden helpt exporteren naar Europa, ondersteun je programmamanagers bij internationale projecten, evenementen, beurzen en exportcoaching. Je doet ervaring op met ontwikkelingssamenwerking, duurzaamheid en internationaal handelsbeleid.",
+      requirements: [
+        "Gedurende de hele stage ingeschreven bij een Nederlandse hbo- of wo-opleiding, bijv. internationale studies, economie, geschiedenis, communicatie of politicologie",
+        "Affiniteit met internationale handel en/of ontwikkelingssamenwerking",
+        "Goed Engels in woord en geschrift en werkkennis van het Nederlands (minimaal B2 spreken en lezen)",
+        "Je kunt plannen, prioriteren en je aanpassen aan wisselende taken"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren' op de vacature."
+    },
+    url: "https://www.werkenbijdeoverheid.nl/stages/internship-in-international-projects-at-cbi-RVO-2026-7444"
+  },
+  {
+    company: "Gemeente Haarlemmermeer",
+    title: "Graduation Internship Project Management & Process Optimisation",
+    field: "HR & Management",
+    location: "Hoofddorp",
+    level: "HBO or WO, graduating student",
+    payType: "Allowance",
+    payAmount: "€753 / month",
+    language: "Dutch",
+    start: "February 2027",
+    duration: "32–36 hours a week",
+    deadline: "8 January 2027",
+    description: "For the municipality's Projects cluster you research how consistently large spatial projects follow agreed processes, especially on planning and finances. You map the processes in flowcharts and advise management on a uniform way of working and how to embed it.",
+    requirements: [
+      "Graduating HBO or WO student, e.g. (Technical) Business Administration, Public Administration, Building Engineering or similar",
+      "Available from February for 32–36 hours a week",
+      "Interest in project management and process optimisation",
+      "Strong analytical skills and a structured, independent way of working",
+      "Good spoken and written Dutch; comfortable conducting interviews"
+    ],
+    howToApply: "Apply with your CV and motivation letter via the 'solliciteer nu' button on the listing.",
+    nl: {
+      title: "Afstudeerstage Projectmanagement & Procesoptimalisatie",
+      level: "Hbo of wo, afstuderend student",
+      start: "februari 2027",
+      duration: "32–36 uur per week",
+      deadline: "8 januari 2027",
+      description: "Voor het cluster Projecten van de gemeente onderzoek je hoe consequent grote ruimtelijke projecten de afgesproken werkwijze volgen, vooral op planning en financiën. Je legt de processen vast in stroomschema's en adviseert het management over één uniforme werkwijze en hoe die te borgen.",
+      requirements: [
+        "Afstuderend hbo- of wo-student, bijv. (Technische) Bedrijfskunde, Bestuurskunde, Bouwkunde of vergelijkbaar",
+        "Vanaf februari beschikbaar voor 32–36 uur per week",
+        "Interesse in projectmanagement en procesoptimalisatie",
+        "Sterk analytisch vermogen en een gestructureerde, zelfstandige werkhouding",
+        "Goed Nederlands in woord en geschrift; je neemt graag interviews af"
+      ],
+      howToApply: "Solliciteer met cv en motivatiebrief via de knop 'solliciteer nu' op de vacature."
+    },
+    url: "https://www.binnenlandsbestuur.nl/vacatures/afstudeerstage-projectmanagement-procesoptimalisatie-wq"
+  },
+  {
+    company: "Gemeente Den Haag",
+    title: "Internship Project Assistant – International Relations",
+    field: "Law & Government",
+    location: "The Hague",
+    level: "HBO or WO",
+    payType: "Allowance",
+    payAmount: "€652 / month",
+    language: "Dutch & English",
+    start: "February 2027",
+    duration: "February – July 2027 (or in consultation), 32–40 hours a week",
+    deadline: "31 December 2026",
+    description: "You support the city's International Relations team, helping to receive international delegations, organise events and join meetings with international partners in The Hague. This is a hands-on internship at City Hall; graduation internships are not considered.",
+    requirements: [
+      "HBO or WO student in international relations, political science, public administration, history or similar",
+      "Knowledge of or strong interest in international themes and how they play out locally",
+      "Available 32–40 hours a week",
+      "Excellent spoken and written Dutch and English",
+      "Accurate, well organised and skilled in Microsoft 365",
+      "Certificate of conduct (VOG) is part of the selection procedure"
+    ],
+    howToApply: "Apply through the online application form on the listing, with a motivation letter.",
+    nl: {
+      title: "Stage Projectmedewerker Internationale Relaties",
+      level: "Hbo of wo",
+      start: "februari 2027",
+      duration: "februari – juli 2027 (of in overleg), 32–40 uur per week",
+      deadline: "31 december 2026",
+      description: "Je ondersteunt het team Internationale Relaties van de gemeente bij het ontvangen van internationale delegaties, het organiseren van evenementen en gesprekken met internationale partners in Den Haag. Het is een meewerkstage op het stadhuis; afstudeerstages worden niet in behandeling genomen.",
+      requirements: [
+        "Hbo- of wo-student internationale betrekkingen, politicologie, bestuurskunde, geschiedenis of vergelijkbaar",
+        "Kennis van of grote interesse in internationale thema's en hun lokale vertaling",
+        "32–40 uur per week inzetbaar",
+        "Uitstekend Nederlands en Engels, mondeling en schriftelijk",
+        "Nauwkeurig, goed in plannen en organiseren en vaardig met Microsoft 365",
+        "Een VOG-aanvraag is onderdeel van de selectieprocedure"
+      ],
+      howToApply: "Solliciteer via het online sollicitatieformulier op de vacature, met een motivatiebrief."
+    },
+    url: "https://werkenvoor.denhaag.nl/vacature/stage-projectmedewerker/"
+  },
+  {
+    company: "Gemeente Zoetermeer",
+    title: "Legal Internship at the Municipality of Zoetermeer",
+    field: "Law & Government",
+    location: "Zoetermeer",
+    level: "HBO or WO law student",
+    payType: "Allowance",
+    payAmount: "up to €400 net / month",
+    language: "",
+    start: "February 2027",
+    duration: "At least 3 days a week (24 hours)",
+    deadline: "",
+    description: "In the municipality's legal advice, procurement and subsidies department you help handle Open Government Act (Woo) requests and GDPR requests, and contribute to policy on topics such as the legal impact of the EU AI Act. With a broader assignment you can also support municipal lawyers on administrative or private law questions.",
+    requirements: [
+      "Enrolled in an HBO or WO law programme in the Netherlands",
+      "Available at least three days a week from February 2027",
+      "Knowledge of administrative, private or privacy law (GDPR/Woo) is useful, depending on the assignment",
+      "Careful with information and able to explain legal findings clearly"
+    ],
+    howToApply: "Apply via the 'Solliciteer direct' button on the listing; the vacancy closes once a suitable student is found.",
+    nl: {
+      title: "Stage juridisch bij de gemeente Zoetermeer",
+      level: "Hbo- of wo-student rechten",
+      start: "februari 2027",
+      duration: "Minimaal 3 dagen per week (24 uur)",
+      deadline: "",
+      description: "Bij de afdeling Juridisch advies, inkoop en subsidie help je bij de afhandeling van Woo-verzoeken en AVG-verzoeken en denk je mee over beleid, bijvoorbeeld de juridische gevolgen van de Europese AI-verordening. Bij een bredere opdracht ondersteun je ook gemeentejuristen bij bestuurs- of privaatrechtelijke vragen.",
+      requirements: [
+        "Je volgt een hbo- of wo-opleiding rechten in Nederland",
+        "Vanaf februari 2027 minimaal drie dagen per week beschikbaar",
+        "Kennis van bestuursrecht, privaatrecht of privacyrecht (AVG/Woo) is handig, afhankelijk van de opdracht",
+        "Zorgvuldig met informatie en je legt juridische bevindingen helder uit"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteer direct' op de vacature; de vacature sluit zodra er een geschikte student is gevonden."
+    },
+    url: "https://www.werkenbijzoetermeer.nl/vacatures/stage-juridisch-bij-de-gemeente-zoetermeer-2026-2315"
+  },
+  {
+    company: "ABN AMRO",
+    title: "HR Recruitment Intern",
+    field: "HR & Management",
+    location: "Amsterdam",
+    level: "HBO or WO student",
+    payType: "Allowance",
+    payAmount: "€750 / month",
+    language: "Dutch & English",
+    start: "February 2027",
+    duration: "At least 6 months, full-time",
+    deadline: "",
+    description: "Run the recruitment and selection of new interns at the bank's internship office: screening CVs, publishing vacancies and matching candidates with hiring managers.",
+    requirements: [
+      "HBO or WO student in HRM, Hospitality Management, Business Administration or Psychology",
+      "Enrolled at a (European) university or university of applied sciences for the whole internship",
+      "Available from February 2027 for at least 6 months",
+      "Fluent in Dutch and English",
+      "Affinity with recruitment"
+    ],
+    howToApply: "Apply online via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stagiair(e) HR Recruitment",
+      level: "Hbo- of wo-student",
+      start: "februari 2027",
+      duration: "Minimaal 6 maanden, fulltime",
+      deadline: "",
+      description: "Je verzorgt de werving en selectie van nieuwe stagiairs bij het stagebureau van de bank: cv's beoordelen, vacatures plaatsen en kandidaten koppelen aan managers.",
+      requirements: [
+        "Hbo- of wo-student HRM, Hospitality Management, Bedrijfskunde of Psychologie",
+        "Gedurende de hele stage ingeschreven bij een (Europese) universiteit of hogeschool",
+        "Beschikbaar vanaf februari 2027 voor minimaal 6 maanden",
+        "Vloeiend Nederlands en Engels",
+        "Affiniteit met recruitment"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1121259/stagiair-e--hr-recruitment"
+  },
+  {
+    company: "RAI Amsterdam",
+    title: "Recruitment Intern",
+    field: "HR & Management",
+    location: "Amsterdam",
+    level: "HBO or WO bachelor",
+    payType: "Allowance",
+    payAmount: "€750 / month",
+    language: "Dutch & English",
+    start: "February 2027",
+    duration: "At least 5 months, full-time (40 hours)",
+    deadline: "",
+    description: "Handle recruitment for the Amsterdam convention and exhibition centre from vacancy to interview, and help out with student events and HR projects.",
+    requirements: [
+      "HBO or WO bachelor student",
+      "Interest in recruitment and enjoy working with people",
+      "Able to juggle several tasks and build a network",
+      "Good spoken and written Dutch and English",
+      "Available from February 2027 for at least 5 months"
+    ],
+    howToApply: "Apply via the 'Solliciteren op website' button on the listing, which leads to RAI's own site.",
+    nl: {
+      title: "Stage Recruitment",
+      level: "Hbo- of wo-bachelor",
+      start: "februari 2027",
+      duration: "Minimaal 5 maanden, fulltime (40 uur)",
+      deadline: "",
+      description: "Je regelt de werving voor het congres- en beurscentrum in Amsterdam, van vacature tot sollicitatiegesprek, en helpt mee bij studentenevenementen en HR-projecten.",
+      requirements: [
+        "Hbo- of wo-bachelorstudent",
+        "Interesse in recruitment en plezier in contact met mensen",
+        "Kunt meerdere taken tegelijk aan en bouwt makkelijk een netwerk op",
+        "Goed Nederlands en Engels in woord en geschrift",
+        "Beschikbaar vanaf februari 2027 voor minimaal 5 maanden"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren op website' bij de vacature; je komt dan op de site van RAI."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1110409/stage-recruitment"
+  },
+  {
+    company: "Mediahuis Nederland",
+    title: "Learning & Development Intern",
+    field: "HR & Management",
+    location: "Amsterdam",
+    level: "HBO or WO (e.g. HRM, Applied Psychology)",
+    payType: "Allowance",
+    payAmount: "€400 / month",
+    language: "Dutch",
+    start: "February 2027",
+    duration: "32–36 hours a week",
+    deadline: "",
+    description: "Help the media company's HR team prepare and run training and learning programmes, support onboarding of new staff and contribute to HR development projects.",
+    requirements: [
+      "HBO or WO student, for example HRM or Applied Psychology",
+      "Good command of Dutch",
+      "Clear interest in Learning & Development (no prior L&D knowledge needed)",
+      "Eager to learn and able to work independently and in a structured way",
+      "Available 32–36 hours a week from February 2027"
+    ],
+    howToApply: "Apply via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stage Leren & Ontwikkelen",
+      level: "Hbo of wo (bijv. HRM, Toegepaste Psychologie)",
+      start: "februari 2027",
+      duration: "32–36 uur per week",
+      deadline: "",
+      description: "Je helpt het HR-team van het mediabedrijf bij het voorbereiden en uitvoeren van trainingen en leerprogramma's, ondersteunt bij onboarding en draagt bij aan HR-ontwikkelprojecten.",
+      requirements: [
+        "Hbo- of wo-student, bijvoorbeeld HRM of Toegepaste Psychologie",
+        "Goede beheersing van het Nederlands",
+        "Duidelijke interesse in Leren & Ontwikkelen (voorkennis niet nodig)",
+        "Leergierig en in staat zelfstandig en gestructureerd te werken",
+        "Beschikbaar voor 32–36 uur per week vanaf februari 2027"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1120050/stage-leren---ontwikkelen"
+  },
+  {
+    company: "Arcadis",
+    title: "Internship People, Data & Insights",
+    field: "HR & Management",
+    location: "Amsterdam",
+    level: "HBO or WO (bachelor or master)",
+    payType: "Not stated",
+    payAmount: "",
+    language: "English",
+    start: "February 2027",
+    duration: "Full-time",
+    deadline: "11 May 2027",
+    description: "Join a small intern cohort in Arcadis' Global People team at its Amsterdam HQ, working on topics such as workforce strategy, people analytics, AI and behavioural science.",
+    requirements: [
+      "HBO or WO student (bachelor or master), e.g. business, engineering, data/AI, people and behaviour or design",
+      "Curious and practical problem-solver, with an example of earlier research or project work",
+      "Good communication and collaboration skills",
+      "Responsible use of data and AI (privacy, bias)",
+      "Professional English"
+    ],
+    howToApply: "Apply via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stage People, Data & Insights",
+      level: "Hbo of wo (bachelor of master)",
+      start: "februari 2027",
+      duration: "Fulltime",
+      deadline: "11 mei 2027",
+      description: "Je werkt in een kleine groep stagiairs binnen het wereldwijde People-team op het hoofdkantoor van Arcadis in Amsterdam, aan onderwerpen als personeelsstrategie, people analytics, AI en gedragswetenschap.",
+      requirements: [
+        "Hbo- of wo-student (bachelor of master), bijv. bedrijfskunde, techniek, data/AI, mens en gedrag of design",
+        "Nieuwsgierig en praktisch probleemoplosser, met een voorbeeld van eerder onderzoek of projectwerk",
+        "Goede communicatie- en samenwerkingsvaardigheden",
+        "Verantwoord omgaan met data en AI (privacy, bias)",
+        "Professioneel Engels"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1112313/internship---people--data---insights"
+  },
+  {
+    company: "Center Parcs Europe",
+    title: "Recruitment Intern (February 2027)",
+    field: "HR & Management",
+    location: "Capelle aan den IJssel",
+    level: "HBO (MBO-4 also accepted)",
+    payType: "Allowance",
+    payAmount: "€450 / month",
+    language: "Dutch & English",
+    start: "February 2027",
+    duration: "5–6 months, 32–38 hours a week",
+    deadline: "",
+    description: "Support the Talent Acquisition team at Center Parcs' European head office across the full hiring process, from writing vacancies to screening and interviewing, plus campus promotion.",
+    requirements: [
+      "Studying HR Management, (Applied) Psychology, Commerce or a related programme at HBO (or MBO-4) level",
+      "Available from February 2027 for 32–38 hours a week",
+      "Good written and spoken Dutch and English",
+      "Accurate, proactive and able to handle confidential information",
+      "Good Microsoft Office skills (Word, Outlook, Excel, PowerPoint)"
+    ],
+    howToApply: "Apply via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stage Recruitment februari 2027",
+      level: "Hbo (ook mbo-4)",
+      start: "februari 2027",
+      duration: "5–6 maanden, 32–38 uur per week",
+      deadline: "",
+      description: "Je ondersteunt het Talent Acquisition-team op het Europese hoofdkantoor van Center Parcs bij het hele wervingsproces, van vacatureteksten tot screenen en gesprekken voeren, en bij promotie op hogescholen.",
+      requirements: [
+        "Opleiding HRM, (Toegepaste) Psychologie, Commercieel of verwant op hbo- (of mbo-4-)niveau",
+        "Beschikbaar vanaf februari 2027 voor 32–38 uur per week",
+        "Goed Nederlands en Engels in woord en geschrift",
+        "Nauwkeurig, proactief en discreet met vertrouwelijke informatie",
+        "Goede kennis van Microsoft Office (Word, Outlook, Excel, PowerPoint)"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1128821/stage-recruitment-februari-2027"
+  },
+  {
+    company: "Cefetra Group",
+    title: "HR Internship",
+    field: "HR & Management",
+    location: "Rotterdam",
+    level: "HBO or WO bachelor (HRM)",
+    payType: "Allowance",
+    payAmount: "€525 / month",
+    language: "Dutch & English",
+    start: "February 2027",
+    duration: "February–June 2027, full-time",
+    deadline: "",
+    description: "Work-along internship in the HR team of this agricultural trading company in central Rotterdam, helping with onboarding, talent acquisition, training administration and HR projects.",
+    requirements: [
+      "HRM student at HBO or WO level looking for a meewerkstage",
+      "Fluent Dutch and English, written and spoken",
+      "Skilled in Excel, PowerPoint, Teams, Canva and SharePoint",
+      "Entrepreneurial, curious and keen to learn",
+      "Available full-time from February to June 2027"
+    ],
+    howToApply: "Apply via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "HR-stage",
+      level: "Hbo- of wo-bachelor (HRM)",
+      start: "februari 2027",
+      duration: "Februari–juni 2027, fulltime",
+      deadline: "",
+      description: "Meewerkstage op de HR-afdeling van dit agrarische handelsbedrijf in hartje Rotterdam, met taken in onboarding, talent acquisition, opleidingsadministratie en HR-projecten.",
+      requirements: [
+        "Hbo- of wo-student HRM die een meewerkstage zoekt",
+        "Vloeiend Nederlands en Engels in woord en geschrift",
+        "Handig met Excel, PowerPoint, Teams, Canva en SharePoint",
+        "Ondernemend, nieuwsgierig en leergierig",
+        "Fulltime beschikbaar van februari tot en met juni 2027"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1120914/hr-internship"
+  },
+  {
+    company: "MediaMarkt Benelux",
+    title: "Human Resources Intern",
+    field: "HR & Management",
+    location: "Rotterdam",
+    level: "HBO or WO bachelor",
+    payType: "Not stated",
+    payAmount: "",
+    language: "Dutch",
+    start: "",
+    duration: "32–40 hours a week",
+    deadline: "",
+    description: "Support the HR team at MediaMarkt's Benelux head office on the Rotterdam Wilhelminakade with recruitment, onboarding, employer branding, engagement and HR data.",
+    requirements: [
+      "HBO or WO bachelor student in HR, Business Administration, Communication or similar",
+      "Fluent Dutch",
+      "Interest in technology, recruitment, employer branding and HR",
+      "Proactive, flexible and shows initiative",
+      "Available 32–40 hours a week"
+    ],
+    howToApply: "Apply via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stage Human Resources",
+      level: "Hbo- of wo-bachelor",
+      start: "",
+      duration: "32–40 uur per week",
+      deadline: "",
+      description: "Je ondersteunt het HR-team op het Benelux-hoofdkantoor van MediaMarkt aan de Rotterdamse Wilhelminakade bij werving, onboarding, employer branding, betrokkenheid en HR-data.",
+      requirements: [
+        "Hbo- of wo-bachelorstudent HR, Bedrijfskunde, Communicatie of vergelijkbaar",
+        "Vloeiend Nederlands",
+        "Interesse in technologie, recruitment, employer branding en HR",
+        "Proactief, flexibel en neemt initiatief",
+        "Beschikbaar voor 32–40 uur per week"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1113961/internship-human-resources"
+  },
+  {
+    company: "NN Group",
+    title: "HBO/WO Internship HR and Communication",
+    field: "HR & Management",
+    location: "The Hague",
+    level: "HBO or WO, final phase of studies",
+    payType: "Allowance",
+    payAmount: "€650 / month",
+    language: "English",
+    start: "March 2027",
+    duration: "32 hours a week (4 days), hybrid",
+    deadline: "",
+    description: "Support NN's internal professional communities ('guilds') with communication, events and workshops, keep internal communication material up to date and help with projects.",
+    requirements: [
+      "In the final phase of an HBO or WO programme in Business Administration, Communication, Psychology, HRM or similar",
+      "Affinity with events, HR, Learning & Development, communication and/or marketing",
+      "Strong communication and organisational skills; proactive and hands-on",
+      "Available 32 hours over 4 days a week",
+      "Fluent English"
+    ],
+    howToApply: "Apply via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Hbo/wo-stage HR en Communicatie",
+      level: "Hbo of wo, laatste fase van de studie",
+      start: "maart 2027",
+      duration: "32 uur per week (4 dagen), hybride",
+      deadline: "",
+      description: "Je ondersteunt de interne vakgemeenschappen ('guilds') van NN met communicatie, evenementen en workshops, houdt interne communicatiemiddelen actueel en helpt bij projecten.",
+      requirements: [
+        "In de afrondende fase van een hbo- of wo-opleiding Bedrijfskunde, Communicatie, Psychologie, HRM of vergelijkbaar",
+        "Affiniteit met evenementen, HR, Leren & Ontwikkelen, communicatie en/of marketing",
+        "Sterk in communiceren en organiseren; proactief en hands-on",
+        "Beschikbaar voor 32 uur verdeeld over 4 dagen per week",
+        "Vloeiend Engels"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1129067/hbo-wo-internship-hr-and-communication"
+  },
+  {
+    company: "ANWB",
+    title: "Recruitment Intern",
+    field: "HR & Management",
+    location: "The Hague",
+    level: "HBO",
+    payType: "Allowance",
+    payAmount: "€500 / month",
+    language: "Dutch",
+    start: "February 2027",
+    duration: "February–July 2027, 32–40 hours a week",
+    deadline: "",
+    description: "Help the ANWB recruitment team hire seasonal staff for the ANWB Alarmcentrale by screening applications, keeping candidate data up to date and contacting applicants.",
+    requirements: [
+      "HBO student",
+      "Fluent Dutch",
+      "Available 32–40 hours a week from February to July 2027"
+    ],
+    howToApply: "Apply via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stagiair Recruitment",
+      level: "Hbo",
+      start: "februari 2027",
+      duration: "Februari–juli 2027, 32–40 uur per week",
+      deadline: "",
+      description: "Je helpt het recruitmentteam van de ANWB bij het werven van seizoenskrachten voor de ANWB Alarmcentrale door sollicitaties te screenen, kandidaatgegevens bij te houden en contact te hebben met sollicitanten.",
+      requirements: [
+        "Hbo-student",
+        "Vloeiend Nederlands",
+        "Beschikbaar voor 32–40 uur per week van februari tot en met juli 2027"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren op website' bij de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1108974/stagiair-recruitment"
+  },
+  {
+    company: "HelloFresh",
+    title: "Legal & Compliance Intern",
+    field: "Law & Government",
+    location: "Amsterdam",
+    level: "HBO or WO, bachelor or master in Law",
+    payType: "Paid",
+    payAmount: "",
+    language: "Dutch & English",
+    start: "As soon as possible",
+    duration: "5–6 months, 40 hours a week",
+    deadline: "",
+    description: "You support the Benelux legal team by drafting and checking standard contracts such as NDAs and supplier agreements, answering routine legal questions from other departments and keeping compliance records and templates up to date. The internship is hybrid, with travel, lunch and home-working allowances.",
+    requirements: [
+      "Currently enrolled in a Law bachelor or master at a university or hogeschool (HBO or WO)",
+      "Fluent Dutch and English",
+      "Available full-time (40 hours a week) for 5–6 months"
+    ],
+    howToApply: "Apply online via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stage Legal & Compliance",
+      level: "Hbo of wo, bachelor of master Rechten",
+      start: "zo snel mogelijk",
+      duration: "5–6 maanden, 40 uur per week",
+      deadline: "",
+      description: "Je ondersteunt het juridische team voor de Benelux met het opstellen en controleren van standaardcontracten zoals geheimhoudings- en leveranciersovereenkomsten, beantwoordt eenvoudige juridische vragen van andere afdelingen en houdt compliance-administratie en templates bij. De stage is hybride, met vergoedingen voor reizen, lunch en thuiswerken.",
+      requirements: [
+        "Ingeschreven voor een bachelor of master Rechten aan een universiteit of hogeschool (hbo of wo)",
+        "Vloeiend Nederlands en Engels",
+        "Fulltime beschikbaar (40 uur per week) voor 5–6 maanden"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1126272/legal---compliance-intern--f-m-x-"
+  },
+  {
+    company: "Ligo",
+    title: "Legal Internship (LegalTech)",
+    field: "Law & Government",
+    location: "Amsterdam",
+    level: "HBO or WO bachelor",
+    payType: "Not stated",
+    payAmount: "",
+    language: "Dutch",
+    start: "",
+    duration: "Full-time",
+    deadline: "",
+    description: "At this legal tech scale-up you are the first point of contact for entrepreneurs with legal questions, helping them choose a business structure and the contracts they need while working alongside notarial paralegals. You also contribute ideas to improve the company's legal services.",
+    requirements: [
+      "HBO or WO bachelor student (law-related)",
+      "Fluent Dutch",
+      "Available full-time"
+    ],
+    howToApply: "Apply online via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Juridische stage (LegalTech)",
+      level: "Hbo- of wo-bachelor",
+      start: "",
+      duration: "Fulltime",
+      deadline: "",
+      description: "Bij deze legaltech-scale-up ben je het eerste aanspreekpunt voor ondernemers met juridische vragen en help je hen een rechtsvorm en de juiste contracten te kiezen, in samenwerking met notariële paralegals. Daarnaast denk je mee over het verbeteren van de juridische dienstverlening.",
+      requirements: [
+        "Hbo- of wo-bachelorstudent (juridische richting)",
+        "Vloeiend Nederlands",
+        "Fulltime beschikbaar"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1123867/juridische-stage--legaltech-"
+  },
+  {
+    company: "Het Juridisch Loket",
+    title: "Legal Aid Intern, Zaandam office (February 2027)",
+    field: "Law & Government",
+    location: "Zaandam",
+    level: "HBO bachelor, 3rd year Law (HBO-Rechten) or SJD",
+    payType: "Allowance",
+    payAmount: "€750 / month",
+    language: "Dutch",
+    start: "1 February 2027",
+    duration: "At least 10 months, 32 hours a week",
+    deadline: "",
+    description: "You help people who come to this legal aid organisation by clarifying their questions and giving legal information at the counter, in consultations and by phone. You work in a team with legal advisers, discuss cases and contact other organisations where needed.",
+    requirements: [
+      "3rd-year HBO Law (HBO-Rechten) or SJD student",
+      "Basic knowledge of Dutch law and able to explain it clearly",
+      "Fluent Dutch; English is useful",
+      "Careful with confidential information",
+      "Available 32 hours a week for at least 10 months from 1 February 2027"
+    ],
+    howToApply: "Apply online via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stagiair vestiging Zaandam (februari 2027)",
+      level: "Hbo-bachelor, 3e jaar HBO-Rechten of SJD",
+      start: "1 februari 2027",
+      duration: "Minimaal 10 maanden, 32 uur per week",
+      deadline: "",
+      description: "Je helpt mensen die bij deze rechtshulporganisatie aankloppen door hun vraag scherp te krijgen en juridische informatie te geven aan de balie, in spreekkamers en telefonisch. Je werkt in een team met juridisch adviseurs, bespreekt zaken en schakelt waar nodig andere organisaties in.",
+      requirements: [
+        "Derdejaars student HBO-Rechten of SJD",
+        "Basiskennis van het Nederlandse recht en dit helder kunnen uitleggen",
+        "Vloeiend Nederlands; Engels is handig",
+        "Zorgvuldig met vertrouwelijke informatie",
+        "Beschikbaar voor 32 uur per week, minimaal 10 maanden vanaf 1 februari 2027"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1084788/stagiair-vestiging-zaandam-februari-2027"
+  },
+  {
+    company: "Signify Nederland",
+    title: "Integrity Investigations Internship",
+    field: "Law & Government",
+    location: "Amsterdam",
+    level: "HBO or WO bachelor",
+    payType: "Allowance",
+    payAmount: "",
+    language: "English",
+    start: "",
+    duration: "Full-time",
+    deadline: "",
+    description: "In the Business Integrity Office you support internal integrity investigations by preparing documents, doing research, taking interview notes and writing summaries. You also help investigation managers with reporting and improvement projects, including work on insider trading and AI.",
+    requirements: [
+      "HBO or WO bachelor student in law, HR, criminology, safety & security, psychology or a related field",
+      "Fluent English, spoken and written",
+      "Discreet and able to handle confidential information",
+      "Structured, detail-oriented and proactive",
+      "Registered as a student for the whole internship (non-EU students need extra university paperwork)"
+    ],
+    howToApply: "Apply online via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stage Integrity Investigations",
+      level: "Hbo- of wo-bachelor",
+      start: "",
+      duration: "Fulltime",
+      deadline: "",
+      description: "Bij het Business Integrity Office ondersteun je interne integriteitsonderzoeken door documenten voor te bereiden, onderzoek te doen, gespreksverslagen te maken en samenvattingen te schrijven. Ook help je de onderzoeksmanagers met rapportages en verbeterprojecten, onder meer rond handel met voorkennis en AI.",
+      requirements: [
+        "Hbo- of wo-bachelorstudent rechten, HR, criminologie, integrale veiligheid, psychologie of een verwante richting",
+        "Vloeiend Engels in woord en geschrift",
+        "Discreet en in staat om met vertrouwelijke informatie om te gaan",
+        "Gestructureerd, nauwkeurig en proactief",
+        "Gedurende de hele stage ingeschreven als student (niet-EU-studenten hebben extra documenten van de onderwijsinstelling nodig)"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1118512/integrity-investigations-internship"
+  },
+  {
+    company: "HEUSSEN advocaten & notarissen",
+    title: "Student Internship (Law & Notarial Practice)",
+    field: "Law & Government",
+    location: "Amsterdam",
+    level: "HBO or WO, final phase of bachelor or master in (notarial) law",
+    payType: "Allowance",
+    payAmount: "",
+    language: "Dutch",
+    start: "",
+    duration: "Full-time (part-time negotiable)",
+    deadline: "",
+    description: "At this independent Amsterdam law and notarial firm you draft court documents and client letters, carry out legal research and join meetings and hearings. You get exposure to areas such as banking and finance, M&A and employment law.",
+    requirements: [
+      "HBO or WO student in the final phase of a bachelor, or a master in Dutch law or notarial law",
+      "Interest in commercial legal practice",
+      "Fluent Dutch",
+      "Enthusiastic, eager to learn and ambitious"
+    ],
+    howToApply: "Apply online via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Studentstage (advocatuur & notariaat)",
+      level: "Hbo of wo, afrondende fase bachelor of master (notarieel) recht",
+      start: "",
+      duration: "Fulltime (parttime bespreekbaar)",
+      deadline: "",
+      description: "Bij dit onafhankelijke Amsterdamse advocaten- en notariskantoor stel je processtukken en brieven aan cliënten op, doe je juridisch onderzoek en schuif je aan bij besprekingen en zittingen. Je maakt kennis met onder meer bank- en financieringsrecht, M&A en arbeidsrecht.",
+      requirements: [
+        "Hbo- of wo-student in de afrondende fase van de bachelor, of master Nederlands recht of notarieel recht",
+        "Interesse in de zakelijke rechtspraktijk",
+        "Vloeiend Nederlands",
+        "Enthousiast, leergierig en ambitieus"
+      ],
+      howToApply: "Solliciteer online via de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1122104/student-stages"
+  },
+  {
+    company: "BMW Group Nederland",
+    title: "Legal Internship (Meewerkstage Legal)",
+    field: "Law & Government",
+    location: "Rijswijk",
+    level: "HBO or WO law student",
+    payType: "Allowance",
+    payAmount: "€650 / month",
+    language: "Dutch",
+    start: "",
+    duration: "32–40 hours a week",
+    deadline: "",
+    description: "Join the legal team of BMW Financial Services Nederland and help with legal research, contract and privacy questions, financial supervision topics and drafting legal documents. You also get to contribute to legal tech and practical AI tools for the legal department.",
+    requirements: [
+      "HBO or WO student in a law-related programme",
+      "Fluent Dutch",
+      "Available 32–40 hours a week",
+      "Eager to learn, structured and analytical",
+      "Able to work independently and in a team",
+      "Interest in business and complex legal questions"
+    ],
+    howToApply: "Apply through the company's website via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Meewerkstage Legal",
+      level: "Hbo- of wo-student rechten",
+      start: "",
+      duration: "32–40 uur per week",
+      deadline: "",
+      description: "Je werkt mee in het juridische team van BMW Financial Services Nederland aan juridisch onderzoek, contracten, privacyvragen, financieel toezicht en het opstellen van juridische stukken. Daarnaast denk je mee over legal tech en praktische AI-toepassingen voor de afdeling.",
+      requirements: [
+        "Hbo- of wo-student met een juridische studierichting",
+        "Vloeiend Nederlands",
+        "Beschikbaar voor 32–40 uur per week",
+        "Leergierig, gestructureerd en analytisch",
+        "Kan zelfstandig en in teamverband werken",
+        "Interesse in het bedrijfsleven en complexe juridische vraagstukken"
+      ],
+      howToApply: "Solliciteer via de website van het bedrijf met de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1123901/meewerkstage-legal"
+  },
+  {
+    company: "Allianz Partners",
+    title: "Compliance Intern",
+    field: "Law & Government",
+    location: "Rotterdam",
+    level: "HBO or WO student, preferably law",
+    payType: "Allowance",
+    payAmount: "€850 / month",
+    language: "Dutch",
+    start: "",
+    duration: "12 months (minimum 6–9 months availability), based on 38 hours a week",
+    deadline: "",
+    description: "Support the compliance officers and anti-fraud coordinators of Allianz Partners and help advise other departments on topics such as privacy, anti-money laundering, sanctions and customer protection. You work hybrid and collaborate with colleagues in Belgium, Luxembourg and Germany.",
+    requirements: [
+      "Enrolled in a relevant HBO or university programme, preferably law",
+      "Available for at least 6 to 9 months",
+      "Fluent Dutch; English is a plus",
+      "Accurate, well-structured and a good communicator",
+      "Good skills in Excel and PowerPoint"
+    ],
+    howToApply: "Apply through the company's website via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Stage Compliance",
+      level: "Hbo- of wo-student, bij voorkeur rechten",
+      start: "",
+      duration: "12 maanden (minimaal 6–9 maanden beschikbaar), op basis van 38 uur per week",
+      deadline: "",
+      description: "Je ondersteunt de compliance officers en anti-fraudecoördinatoren van Allianz Partners en adviseert andere afdelingen over onderwerpen als privacy, witwassen, sancties en klantbescherming. Je werkt hybride en samen met collega's in België, Luxemburg en Duitsland.",
+      requirements: [
+        "Je volgt een relevante hbo- of universitaire opleiding, bij voorkeur rechten",
+        "Minimaal 6 tot 9 maanden beschikbaar",
+        "Vloeiend Nederlands; Engels is een pré",
+        "Nauwkeurig, gestructureerd en communicatief vaardig",
+        "Goede vaardigheden in Excel en PowerPoint"
+      ],
+      howToApply: "Solliciteer via de website van het bedrijf met de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1109421/compliance-intern"
+  },
+  {
+    company: "Schaap",
+    title: "Student Internship Law / Notarial Practice",
+    field: "Law & Government",
+    location: "Rotterdam",
+    level: "HBO or WO, 3rd-year bachelor or master student",
+    payType: "Allowance",
+    payAmount: "€700 / month",
+    language: "Dutch",
+    start: "",
+    duration: "2 months full-time (3-month thesis internship possible)",
+    deadline: "",
+    description: "At this Rotterdam law and notary firm you answer legal questions and draft advice, contracts, court documents or notarial deeds, and you attend meetings. An experienced lawyer or junior notary supervises you and you receive a written assessment at the end.",
+    requirements: [
+      "Third-year bachelor or master student (HBO or WO)",
+      "Fluent Dutch",
+      "Available full-time for two months"
+    ],
+    howToApply: "Apply with the 'Solliciteren' button on the Magnet.me listing (a Magnet.me account is needed).",
+    nl: {
+      title: "Studentstage advocatuur / notariaat",
+      level: "Hbo of wo, derdejaars bachelor- of masterstudent",
+      start: "",
+      duration: "2 maanden fulltime (scriptiestage van 3 maanden mogelijk)",
+      deadline: "",
+      description: "Bij dit Rotterdamse advocaten- en notariskantoor beantwoord je juridische vragen en stel je concepten op van adviezen, overeenkomsten, processtukken of notariële akten, en woon je besprekingen bij. Een ervaren advocaat of kandidaat-notaris begeleidt je en aan het eind krijg je een schriftelijke beoordeling.",
+      requirements: [
+        "Derdejaars bachelor- of masterstudent (hbo of wo)",
+        "Vloeiend Nederlands",
+        "Twee maanden fulltime beschikbaar"
+      ],
+      howToApply: "Solliciteer via de knop 'Solliciteren' in de vacature op Magnet.me (je hebt een Magnet.me-account nodig)."
+    },
+    url: "https://magnet.me/nl-NL/vacature/215725/studentstage"
+  },
+  {
+    company: "CBR",
+    title: "Law Internship (Meewerkstage Rechten)",
+    field: "Law & Government",
+    location: "Rijswijk",
+    level: "HBO or WO law student",
+    payType: "Allowance",
+    payAmount: "€702 / month",
+    language: "Dutch",
+    start: "Early 2027 (intake in the first week of 2027)",
+    duration: "16–32 hours a week",
+    deadline: "16 January 2027",
+    description: "Work with the legal department of the Dutch driving-test authority on open-government (Woo) requests, GDPR decisions and advice on CBR's products and services. The exact focus is agreed with you based on your study and learning goals.",
+    requirements: [
+      "Enrolled in a law programme at HBO or WO level",
+      "Available for 16 to 32 hours a week",
+      "Fluent Dutch",
+      "Curious, proactive and able to work independently and in a team"
+    ],
+    howToApply: "Apply through the CBR website via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Meewerkstage Rechten",
+      level: "Hbo- of wo-student rechten",
+      start: "Begin 2027 (intakegesprekken in week 1 van 2027)",
+      duration: "16–32 uur per week",
+      deadline: "16 januari 2027",
+      description: "Je werkt mee op de juridische afdeling van het CBR aan Woo-verzoeken, AVG-besluiten en adviezen over de producten en diensten van het CBR. De precieze invulling spreek je af op basis van je opleiding en leerdoelen.",
+      requirements: [
+        "Je volgt een juridische opleiding op hbo- of wo-niveau",
+        "Beschikbaar voor 16 tot 32 uur per week",
+        "Vloeiend Nederlands",
+        "Nieuwsgierig, proactief en kan zelfstandig en in een team werken"
+      ],
+      howToApply: "Solliciteer via de website van het CBR met de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1111939/meewerkstage-rechten--hbo-wo-"
+  },
+  {
+    company: "Invorderingsbedrijf B.V.",
+    title: "Law Internship (Meewerkstage Rechten / Legal)",
+    field: "Law & Government",
+    location: "The Hague",
+    level: "HBO law or WO law student",
+    payType: "Allowance",
+    payAmount: "up to €400",
+    language: "Dutch",
+    start: "",
+    duration: "At least 4 months, 24–40 hours a week",
+    deadline: "",
+    description: "At this debt-collection company you advise clients on contract, corporate, rental and enforcement law, keep in touch with lawyers and bailiffs, and draft legal letters. You also manage case planning and attend court hearings.",
+    requirements: [
+      "HBO law (hbo-rechten) or university law student",
+      "Available for at least 4 months, 24–40 hours a week",
+      "Fluent and accurate Dutch, written and spoken",
+      "Some affinity with financial services",
+      "Proactive, communicative and able to work independently"
+    ],
+    howToApply: "Apply through the company's website via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Meewerkstage Rechten (Legal)",
+      level: "Hbo-rechten of wo-rechtsgeleerdheid",
+      start: "",
+      duration: "Minimaal 4 maanden, 24–40 uur per week",
+      deadline: "",
+      description: "Bij dit incassobedrijf adviseer je cliënten over contracten-, ondernemings-, huur- en executierecht, onderhoud je contact met advocaten en deurwaarders en schrijf je juridische brieven. Je beheert ook de dossierplanning en woont zittingen bij.",
+      requirements: [
+        "Student hbo-rechten of universitaire studie Rechtsgeleerdheid",
+        "Minimaal 4 maanden beschikbaar, 24–40 uur per week",
+        "Vloeiend en foutloos Nederlands in woord en geschrift",
+        "Enige affiniteit met financiële dienstverlening",
+        "Proactief, communicatief en zelfstandig"
+      ],
+      howToApply: "Solliciteer via de website van het bedrijf met de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1123729/meewerkstage-rechten--legal-"
+  },
+  {
+    company: "Yur Advocaten",
+    title: "Student Internship Law Firm Rotterdam",
+    field: "Law & Government",
+    location: "Rotterdam",
+    level: "HBO or WO, 3rd-year bachelor or master student in Dutch law",
+    payType: "Allowance",
+    payAmount: "",
+    language: "Dutch",
+    start: "",
+    duration: "2 months, at least 4 days a week",
+    deadline: "",
+    description: "A two-month internship at a Rotterdam law firm where you draft court documents, answer legal questions and attend client meetings and hearings. You set personal learning goals and get a mid-term and final evaluation.",
+    requirements: [
+      "Third-year bachelor or master student in Dutch law (HBO or WO)",
+      "Available at least four days a week for two months",
+      "Fluent Dutch",
+      "Personal development outside study, such as committee work, volunteering or experience abroad"
+    ],
+    howToApply: "Apply through the company's website via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Studentstage advocatuur Rotterdam",
+      level: "Hbo of wo, derdejaars bachelor- of masterstudent Nederlands recht",
+      start: "",
+      duration: "2 maanden, minimaal 4 dagen per week",
+      deadline: "",
+      description: "Een stage van twee maanden bij een Rotterdams advocatenkantoor waar je processtukken opstelt, juridische vragen beantwoordt en cliëntgesprekken en zittingen bijwoont. Je stelt persoonlijke leerdoelen op en krijgt een tussen- en eindevaluatie.",
+      requirements: [
+        "Derdejaars bachelor- of masterstudent Nederlands recht (hbo of wo)",
+        "Minimaal vier dagen per week beschikbaar gedurende twee maanden",
+        "Vloeiend Nederlands",
+        "Persoonlijke ontwikkeling naast je studie, zoals commissiewerk, vrijwilligerswerk of buitenlandervaring"
+      ],
+      howToApply: "Solliciteer via de website van het bedrijf met de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1122593/studentstage-advocatuur-rotterdam"
+  },
+  {
+    company: "FORSYTE Advocaten",
+    title: "Student Internship Business Law",
+    field: "Law & Government",
+    location: "Rotterdam",
+    level: "HBO or WO, final-phase bachelor or master student",
+    payType: "Allowance",
+    payAmount: "",
+    language: "Dutch & English",
+    start: "",
+    duration: "2 months, about 40 hours a week",
+    deadline: "",
+    description: "A two-month internship at a small business-law firm in Rotterdam, doing legal research, co-writing advice and preparing documents for client files. Where possible you join client meetings and court hearings and get regular feedback.",
+    requirements: [
+      "In the final phase of a bachelor or doing a master (HBO or WO)",
+      "Available about 40 hours a week for two months",
+      "Fluent Dutch and English",
+      "Interest in business law, careful work and clear legal writing"
+    ],
+    howToApply: "Apply through the company's website via the 'Solliciteren op website' button on the listing.",
+    nl: {
+      title: "Student-stagiair advocatuur",
+      level: "Hbo of wo, afrondende bachelor- of masterstudent",
+      start: "",
+      duration: "2 maanden, circa 40 uur per week",
+      deadline: "",
+      description: "Een stage van twee maanden bij een klein ondernemingsrechtelijk advocatenkantoor in Rotterdam, waar je juridisch onderzoek doet, meeschrijft aan adviezen en stukken voorbereidt voor cliëntdossiers. Waar mogelijk ga je mee naar cliëntbesprekingen en zittingen en krijg je regelmatig feedback.",
+      requirements: [
+        "Afrondende fase van de bachelor of bezig met een master (hbo of wo)",
+        "Circa 40 uur per week beschikbaar gedurende twee maanden",
+        "Vloeiend Nederlands en Engels",
+        "Interesse in ondernemingsrecht, zorgvuldig werken en helder juridisch schrijven"
+      ],
+      howToApply: "Solliciteer via de website van het bedrijf met de knop 'Solliciteren op website' in de vacature."
+    },
+    url: "https://magnet.me/nl-NL/vacature/1124937/student-stagiair-advocatuur"
   }
 ];
 
