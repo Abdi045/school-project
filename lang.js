@@ -30,6 +30,8 @@ const WORDS = {
   "Marketing & Communication": "Marketing & Communicatie",
   "Logistics & Supply Chain": "Logistiek & Supply Chain",
   "Law & Government": "Recht & Overheid",
+  "Hospitality & Events": "Horeca & Evenementen",
+  "Engineering & Technology": "Techniek & Technologie",
   "The Hague": "Den Haag",
   "English": "Engels",
   "Dutch": "Nederlands",

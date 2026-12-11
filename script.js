@@ -20,8 +20,18 @@ function isEnglish(internship) {
 
 // The pay text, e.g. "€775 / month" / "€775 / maand"
 function payLabel(internship) {
-  if (internship.payType === "Paid" && internship.payAmount) {
-    const dutch = internship.payAmount.replace("/ month", "/ maand").replace("up to", "tot");
+  // If the listing gives an amount, show it (in English and Dutch)
+  if (internship.payAmount) {
+    const dutch = internship.payAmount
+      .replaceAll("/ month", "/ maand")
+      .replace("up to", "tot")
+      .replace("about", "ongeveer")
+      .replace("gross", "bruto")
+      .replace("full-time", "fulltime")
+      .replace("40 hours", "40 uur")
+      .replace("4 days a week", "4 dagen per week")
+      .replace("negotiable", "bespreekbaar")
+      .replace("travel allowance", "reiskostenvergoeding");
     return both(internship.payAmount, dutch);
   }
   if (internship.payType === "Paid") return both("Paid", "Betaald");
@@ -217,11 +227,6 @@ if (featured) {
   document.getElementById("fact-rating").innerHTML = both(avg.toFixed(1), avg.toFixed(1).replace(".", ","));
   document.getElementById("fact-network").innerHTML =
     both(network + " of " + REVIEWS.length, network + " van de " + REVIEWS.length);
-
-  // "Why InternHub?": how many students found their internship through a job site
-  const jobSite = REVIEWS.filter(r => r.foundVia.includes("Job site")).length;
-  document.getElementById("why-jobsite").textContent = jobSite + " of " + REVIEWS.length;
-  document.getElementById("why-jobsite-nl").textContent = jobSite + " van de " + REVIEWS.length;
 
   // Show 6 paid internships first
   const top = INTERNSHIPS
