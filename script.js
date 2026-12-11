@@ -10,8 +10,11 @@
 
 // ---------- 1. SMALL HELPER FUNCTIONS ----------
 
+// "Paid" = you know you get money: a salary, or an allowance with an amount
+// (e.g. "Allowance, €800 / month"). An allowance without an amount doesn't count.
 function isPaid(internship) {
-  return internship.payType === "Paid";
+  return internship.payType === "Paid" ||
+         (internship.payType === "Allowance" && internship.payAmount !== "");
 }
 
 function isEnglish(internship) {
@@ -271,6 +274,14 @@ if (list) {
   paidOnly = params.get("paid") === "1";
   englishOnly = params.get("english") === "1";
 
+  // Did the student tick "I'm looking for a paid internship" on My Account?
+  // Then start with "Paid only" switched on (they can still click it off).
+  let paidFromProfile = false;
+  if (getProfile().paidOnly && !params.has("paid")) {
+    paidOnly = true;
+    paidFromProfile = true;
+  }
+
   function update() {
     const q = searchInput.value.toLowerCase().trim();
 
@@ -297,19 +308,27 @@ if (list) {
       n + " internship" + (n === 1 ? "" : "s") + " found · all open to HBO students · checked on " + LAST_CHECKED.en,
       n + (n === 1 ? " stage" : " stages") + " gevonden · allemaal voor hbo-studenten · gecontroleerd op " + LAST_CHECKED.nl
     );
+    // Explain why "Paid only" is on, when it came from the profile
+    if (paidOnly && paidFromProfile) {
+      count.innerHTML += "<br>" + both(
+        'Showing paid internships only, because of your <a class="accent" href="Myaccount.html">profile setting</a>.',
+        'Je ziet alleen betaalde stages, door je <a class="accent" href="Myaccount.html">profielinstelling</a>.'
+      );
+    }
     renderCards(list, results);
   }
 
   searchInput.addEventListener("input", update);
   fieldFilter.addEventListener("change", update);
   cityFilter.addEventListener("change", update);
-  paidBtn.addEventListener("click", () => { paidOnly = !paidOnly; update(); });
+  paidBtn.addEventListener("click", () => { paidOnly = !paidOnly; paidFromProfile = false; update(); });
   englishBtn.addEventListener("click", () => { englishOnly = !englishOnly; update(); });
   resetBtn.addEventListener("click", () => {
     searchInput.value = "";
     fieldFilter.value = "";
     cityFilter.value = "";
     paidOnly = false;
+    paidFromProfile = false;
     englishOnly = false;
     update();
   });
